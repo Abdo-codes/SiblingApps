@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "appicon-6831580861.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

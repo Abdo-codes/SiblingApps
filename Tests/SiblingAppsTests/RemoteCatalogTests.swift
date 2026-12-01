@@ -29,7 +29,7 @@ struct RemoteCatalogTests {
     let saved = Locked<Catalog?>(nil)
     let model = viewModel(remote: .empty, saved: saved)
     await model.send(.refresh)
-    #expect(model.state.apps.count == 8)
+    #expect(model.state.apps.count == 10)
     #expect(saved.value == nil)
   }
 
@@ -38,7 +38,7 @@ struct RemoteCatalogTests {
     let newer = Catalog(schemaVersion: Catalog.supportedSchemaVersion + 1, apps: [Fixtures.app(1)])
     let model = viewModel(remote: newer, saved: saved)
     await model.send(.refresh)
-    #expect(model.state.apps.count == 8)
+    #expect(model.state.apps.count == 10)
     #expect(saved.value == nil)
   }
 
@@ -46,7 +46,7 @@ struct RemoteCatalogTests {
     let model = Fixtures.viewModel(remoteCatalogURL: Self.url) {
       $0.catalogClient.cached = { .empty }
     }
-    #expect(model.state.apps.count == 8)
+    #expect(model.state.apps.count == 10)
   }
 
   @Test func refreshDownloadsOneTimeInTheInterval() async {

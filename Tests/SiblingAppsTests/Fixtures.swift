@@ -4,6 +4,8 @@ import SiblingAppsAbdoCatalog
 
 /// App Store IDs of the apps in `AbdoCatalog`.
 enum AppID {
+  static let babaAbdo = 6821673461
+  static let honaElqahra = 6831580861
   static let capybaraRush = 6766263673
   static let tateemi = 6760822504
   static let angryNona = 6819626561
