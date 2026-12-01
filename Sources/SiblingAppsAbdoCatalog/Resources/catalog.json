@@ -2,24 +2,45 @@
   "schemaVersion": 1,
   "apps": [
     {
-      "id": 6766263673,
-      "bundleID": "com.abdoelrhman.SwipeTheCapybara",
+      "id": 6821673461,
+      "bundleID": "com.abdoelrhman.KosharyFatma",
       "name": {
-        "en": "Capybara Rush"
+        "en": "Baba Abdo",
+        "ar": "كشري بابا عبده"
       },
       "subtitle": {
-        "en": "Swipe-fast arcade game",
-        "ar": "لعبة أركيد سريعة بالسحب"
+        "en": "Koshary cooking game",
+        "ar": "لعبة طبخ كشري"
       },
       "category": {
         "en": "Games",
         "ar": "الألعاب"
       },
       "platforms": [
+        "iPhone"
+      ],
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/95/9a/fd959a69-8bda-006e-29c8-e9c5166e61b9/AppIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/512x512bb.jpg"
+    },
+    {
+      "id": 6831580861,
+      "bundleID": "com.abdoelrhman.honaelqahra",
+      "name": {
+        "en": "Hona Elqahra",
+        "ar": "هنا القاهرة"
+      },
+      "subtitle": {
+        "en": "Quran radio",
+        "ar": "إذاعات القرآن"
+      },
+      "category": {
+        "en": "Music",
+        "ar": "الموسيقى"
+      },
+      "platforms": [
         "iPhone",
         "iPad"
       ],
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ba/06/ed/ba06eda7-5788-51b4-c506-c6d273541c31/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/bf/68/55bf688c-1f03-8dbd-92f7-06a7e3293e42/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
     },
     {
       "id": 6760822504,
@@ -42,6 +63,26 @@
       ],
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/89/25/ec/8925ecc8-c3c3-5ff0-a7ea-48f73cd1417e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
       "urlScheme": "tateemi"
+    },
+    {
+      "id": 6766263673,
+      "bundleID": "com.abdoelrhman.SwipeTheCapybara",
+      "name": {
+        "en": "Capybara Rush"
+      },
+      "subtitle": {
+        "en": "Swipe-fast arcade game",
+        "ar": "لعبة أركيد سريعة بالسحب"
+      },
+      "category": {
+        "en": "Games",
+        "ar": "الألعاب"
+      },
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ],
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ba/06/ed/ba06eda7-5788-51b4-c506-c6d273541c31/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
     },
     {
       "id": 6819626561,

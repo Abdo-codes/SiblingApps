@@ -1,13 +1,16 @@
 import Foundation
-import Testing
 @testable import SiblingApps
+import SiblingAppsAbdoCatalog
+import Testing
+import UIKit
 
 struct CatalogTests {
   @Test func bundledCatalogHasAllAppsInOrder() {
     #expect(
       Fixtures.bundledCatalog.apps.map(\.id) == [
-        AppID.capybaraRush, AppID.tateemi, AppID.angryNona, AppID.colorTalk,
-        AppID.wifiQR, AppID.swingCoach, AppID.sajdah, AppID.tally, AppID.nightcap,
+        AppID.babaAbdo, AppID.honaElqahra, AppID.tateemi, AppID.capybaraRush,
+        AppID.angryNona, AppID.colorTalk, AppID.wifiQR, AppID.swingCoach,
+        AppID.sajdah, AppID.tally, AppID.nightcap,
       ]
     )
   }
@@ -16,6 +19,16 @@ struct CatalogTests {
     for app in Fixtures.bundledCatalog.apps {
       #expect(app.subtitle.values["ar"] != nil, "\(app.name.values["en"] ?? "")")
       #expect(app.category.values["ar"] != nil, "\(app.name.values["en"] ?? "")")
+    }
+  }
+
+  @Test func bundledAppsHaveBundledIcons() throws {
+    let bundle = try #require(AbdoCatalog.source.bundle)
+    for app in Fixtures.bundledCatalog.apps {
+      #expect(
+        UIImage(named: "appicon-\(app.id)", in: bundle, with: nil) != nil,
+        "\(app.name.values["en"] ?? "")"
+      )
     }
   }
 

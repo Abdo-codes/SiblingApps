@@ -2,6 +2,12 @@
 
 This project uses [Semantic Versioning](https://semver.org). Before 1.0.0, a minor version can break the API.
 
+## 0.5.2
+
+### Added
+
+- `SiblingAppsAbdoCatalog` lists Baba Abdo and Hona Elqahra at the top of the bundled catalog, with their icons.
+
 ## 0.5.1
 
 ### Fixed

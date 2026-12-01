@@ -7,29 +7,34 @@ struct SiblingAppsViewModelTests {
   @Test func hidesTheHostApp() {
     let model = Fixtures.viewModel()
     #expect(!model.state.apps.map(\.id).contains(AppID.wifiQR))
-    #expect(model.state.apps.count == 8)
+    #expect(model.state.apps.count == 10)
   }
 
   @Test func groupsAppsByDevice() {
     let model = Fixtures.viewModel()
-    #expect(model.state.deviceApps.map(\.id) == [AppID.capybaraRush, AppID.tateemi, AppID.angryNona, AppID.colorTalk, AppID.swingCoach])
+    #expect(model.state.deviceApps.map(\.id) == [
+      AppID.babaAbdo, AppID.honaElqahra, AppID.tateemi, AppID.capybaraRush,
+      AppID.angryNona, AppID.colorTalk, AppID.swingCoach,
+    ])
     #expect(model.state.otherDeviceApps.map(\.id) == [AppID.sajdah, AppID.tally, AppID.nightcap])
   }
 
   @Test func featuredAppsPutInstalledAppsLast() {
     let model = Fixtures.viewModel()
-    #expect(model.state.featuredApps.map(\.id) == [AppID.capybaraRush, AppID.angryNona, AppID.colorTalk])
-    #expect(model.state.folderApps.map(\.id) == [AppID.tateemi, AppID.swingCoach, AppID.sajdah, AppID.tally])
+    #expect(model.state.featuredApps.map(\.id) == [AppID.babaAbdo, AppID.honaElqahra, AppID.capybaraRush])
+    #expect(model.state.folderApps.map(\.id) == [AppID.tateemi, AppID.angryNona, AppID.colorTalk, AppID.swingCoach])
   }
 
   @Test func featuredAppsUseInstalledAppsWhenNoOthersAreLeft() {
     let model = Fixtures.viewModel(installedSchemes: [])
-    #expect(model.state.featuredApps.map(\.id) == [AppID.capybaraRush, AppID.tateemi, AppID.angryNona])
+    #expect(model.state.featuredApps.map(\.id) == [AppID.babaAbdo, AppID.honaElqahra, AppID.tateemi])
   }
 
   @Test func actionsDependOnInstallStateAndDevice() throws {
     let model = Fixtures.viewModel()
     let app = { (id: Int) in try #require(model.state.apps.first { $0.id == id }) }
+    #expect(model.state.action(for: try app(AppID.babaAbdo)) == .get)
+    #expect(model.state.action(for: try app(AppID.honaElqahra)) == .get)
     #expect(model.state.action(for: try app(AppID.capybaraRush)) == .get)
     #expect(model.state.action(for: try app(AppID.tateemi)) == .open)
     #expect(model.state.action(for: try app(AppID.sajdah)) == .view)
@@ -45,7 +50,7 @@ struct SiblingAppsViewModelTests {
       }
     }
     #expect(cacheReads.value == 0)
-    #expect(model.state.apps.count == 8)
+    #expect(model.state.apps.count == 10)
   }
 
   @Test func usesTheCacheWithARemoteCatalog() {
@@ -74,7 +79,7 @@ struct SiblingAppsViewModelTests {
       $0.catalogClient.fetch = { _ in throw URLError(.notConnectedToInternet) }
     }
     await model.send(.refresh)
-    #expect(model.state.apps.count == 8)
+    #expect(model.state.apps.count == 10)
   }
 
   @Test func refreshWithoutARemoteCatalogOnlyChecksInstalledApps() async {
