@@ -52,6 +52,8 @@ struct SiblingAppsGrid: View {
               )
             }
             .buttonStyle(.plain)
+            .contentShape(.hoverEffect, .rect(cornerRadius: 14, style: .continuous))
+            .hoverEffect(.highlight)
           }
         }
       }
