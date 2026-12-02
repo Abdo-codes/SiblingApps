@@ -87,6 +87,121 @@ struct SnapshotTests {
     )
   }
 
+  @Test(arguments: [Variant.light, .dark])
+  func highContrast(_ variant: Variant) {
+    let app = CatalogApp(
+      id: AppID.wifiQR,
+      bundleID: "com.example.long",
+      name: LocalizedText(["en": "Wi-Fi QR", "ar": "واي فاي كيو آر"]),
+      subtitle: LocalizedText([
+        "en": "Share your Wi-Fi with guests using a QR code",
+        "ar": "شارك شبكة الواي فاي مع ضيوفك برمز سريع",
+      ]),
+      category: LocalizedText(["en": "Utilities", "ar": "أدوات"]),
+      platforms: [.iPhone, .iPad]
+    )
+    let iconBundle = AbdoCatalog.source.bundle
+    let view = List {
+      AppRow(app: app, action: .get, style: .compact, devicePlatform: .iPhone, iconBundle: iconBundle)
+      AppRow(app: app, action: .open, style: .regular, devicePlatform: .iPhone, iconBundle: iconBundle)
+    }
+    let traits = UITraitCollection(traitsFrom: [
+      UITraitCollection(userInterfaceStyle: variant == .dark ? .dark : .light),
+      UITraitCollection(accessibilityContrast: .high),
+    ])
+    assertSnapshot(
+      of: variant.apply(to: view),
+      as: .image(layout: .device(config: .iPhone13), traits: traits),
+      named: variant.rawValue
+    )
+  }
+
+  @Test(arguments: AXVariant.allCases)
+  func accessibilityStacking(_ variant: AXVariant) {
+    let wifiQR = CatalogApp(
+      id: AppID.wifiQR,
+      bundleID: "com.abdoelrhman.WiFiQR",
+      name: LocalizedText(["en": "Wi-Fi QR", "ar": "واي فاي كيو آر"]),
+      subtitle: LocalizedText([
+        "en": "Share your Wi-Fi with guests using a QR code",
+        "ar": "شارك شبكة الواي فاي مع ضيوفك برمز سريع",
+      ]),
+      category: LocalizedText(["en": "Utilities", "ar": "أدوات"]),
+      platforms: [.iPhone, .iPad]
+    )
+    let tateemi = CatalogApp(
+      id: AppID.tateemi,
+      bundleID: "com.abdoelrhman.Tateemi",
+      name: LocalizedText(["en": "Tateemi", "ar": "تطعيمي"]),
+      subtitle: LocalizedText([
+        "en": "Childhood immunization tracker",
+        "ar": "متابعة تطعيمات الأطفال",
+      ]),
+      category: LocalizedText(["en": "Health & Fitness", "ar": "الصحة واللياقة"]),
+      platforms: [.iPhone, .iPad]
+    )
+    let sajdah = CatalogApp(
+      id: AppID.sajdah,
+      bundleID: "com.sajdahQuraan.app",
+      name: LocalizedText(["en": "Sajdah", "ar": "سجدة"]),
+      subtitle: LocalizedText([
+        "en": "Quran player for the living room",
+        "ar": "القرآن الكريم لشاشة التلفاز",
+      ]),
+      category: LocalizedText(["en": "Reference", "ar": "مراجع"]),
+      platforms: [.appleTV]
+    )
+    let iconBundle = AbdoCatalog.source.bundle
+    let view = List {
+      AppRow(app: wifiQR, action: .get, style: .compact, devicePlatform: .iPhone, iconBundle: iconBundle)
+      AppRow(app: tateemi, action: .open, style: .regular, devicePlatform: .iPhone, iconBundle: iconBundle)
+      AppRow(app: sajdah, action: .view, style: .regular, devicePlatform: .iPhone, iconBundle: iconBundle)
+    }
+    .environment(\.locale, Locale(identifier: variant.isArabic ? "ar" : "en"))
+    .environment(\.layoutDirection, variant.isArabic ? .rightToLeft : .leftToRight)
+    .environment(\.dynamicTypeSize, variant.dynamicTypeSize)
+
+    let config = ViewImageConfig(
+      safeArea: UIEdgeInsets(top: 47, left: 0, bottom: 34, right: 0),
+      size: CGSize(width: 390, height: 1600),
+      traits: UITraitCollection()
+    )
+    let traits = UITraitCollection(traitsFrom: [
+      UITraitCollection(userInterfaceStyle: .light),
+      UITraitCollection(preferredContentSizeCategory: variant.contentSizeCategory),
+    ])
+    assertSnapshot(
+      of: view,
+      as: .image(layout: .device(config: config), traits: traits),
+      named: variant.rawValue
+    )
+  }
+
+  enum AXVariant: String, CaseIterable, Sendable {
+    case ax3English
+    case ax3Arabic
+    case ax5English
+    case ax5Arabic
+
+    var isArabic: Bool {
+      self == .ax3Arabic || self == .ax5Arabic
+    }
+
+    var dynamicTypeSize: DynamicTypeSize {
+      switch self {
+      case .ax3English, .ax3Arabic: .accessibility3
+      case .ax5English, .ax5Arabic: .accessibility5
+      }
+    }
+
+    var contentSizeCategory: UIContentSizeCategory {
+      switch self {
+      case .ax3English, .ax3Arabic: .accessibilityExtraLarge
+      case .ax5English, .ax5Arabic: .accessibilityExtraExtraExtraLarge
+      }
+    }
+  }
+
   enum Variant: String, CaseIterable, Sendable {
     case light, dark, arabic
 

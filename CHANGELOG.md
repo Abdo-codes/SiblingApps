@@ -2,6 +2,21 @@
 
 This project uses [Semantic Versioning](https://semver.org). Before 1.0.0, a minor version can break the API.
 
+## Unreleased
+
+### Added
+
+- `SiblingApps` bundles `PrivacyInfo.xcprivacy` declaring no tracking, no collected data, and no required-reason APIs.
+- `SiblingAppsGrid` adds an iPad pointer hover highlight matching each card's continuous corner radius.
+
+### Changed
+
+- `AppRow` stacks the icon and text vertically above the action capsule at accessibility Dynamic Type sizes and steps up subtitle contrast when Increase Contrast is enabled.
+
+### Fixed
+
+- `StoreProductPresenter` guards against concurrent or duplicate App Store sheet presentations and skips opening Safari when the task is cancelled or the user already dismissed the sheet.
+
 ## 0.5.4
 
 ### Fixed
