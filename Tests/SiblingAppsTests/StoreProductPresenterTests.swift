@@ -357,6 +357,127 @@ struct StoreProductPresenterTests {
     await cancelledTask.value
     #expect(preCancelledPresentCount == 0)
   }
+
+  @Test func allowsNewPresentationAfterDelegateDismissWhileLoadIsStillPending() async {
+    for staleLoadFails in [false, true] {
+      await verifyNewPresentationWhileStaleLoadRemainsPending(
+        dismissViaDelegate: true,
+        staleLoadFails: staleLoadFails
+      )
+    }
+  }
+
+  @Test func allowsNewPresentationAfterSwipeDownWhileLoadIsStillPending() async {
+    for staleLoadFails in [false, true] {
+      await verifyNewPresentationWhileStaleLoadRemainsPending(
+        dismissViaDelegate: false,
+        staleLoadFails: staleLoadFails
+      )
+    }
+  }
+
+  private func verifyNewPresentationWhileStaleLoadRemainsPending(
+    dismissViaDelegate: Bool,
+    staleLoadFails: Bool
+  ) async {
+    let root = StubViewController()
+    var controllers: [SKStoreProductViewController] = []
+    var presentedControllers: Set<ObjectIdentifier> = []
+    var presentCount = 0
+    var dismissCount = 0
+    var loadCount = 0
+    var openedURLs: [URL] = []
+    var loadEntered: CheckedContinuation<Void, Never>?
+    var loadGates: [ObjectIdentifier: CheckedContinuation<Void, Error>] = [:]
+
+    let presenter = StoreProductPresenter(
+      dependencies: StoreProductPresenter.Dependencies(
+        topViewController: { root },
+        makeController: {
+          let controller = SKStoreProductViewController()
+          controllers.append(controller)
+          return controller
+        },
+        presentController: { _, controller in
+          presentCount += 1
+          presentedControllers.insert(ObjectIdentifier(controller))
+        },
+        isControllerPresented: { controller in
+          presentedControllers.contains(ObjectIdentifier(controller))
+        },
+        loadProduct: { controller, _ in
+          loadCount += 1
+          let key = ObjectIdentifier(controller)
+          try await withCheckedThrowingContinuation { continuation in
+            loadGates[key] = continuation
+            loadEntered?.resume()
+            loadEntered = nil
+          }
+        },
+        dismissController: { controller in
+          dismissCount += 1
+          presentedControllers.remove(ObjectIdentifier(controller))
+        },
+        openURL: { openedURLs.append($0) }
+      )
+    )
+
+    let firstTap = Task {
+      await presenter.present(appID: 1, campaignToken: "more-apps", providerToken: nil)
+    }
+    await withCheckedContinuation { continuation in
+      if let first = controllers.first, loadGates[ObjectIdentifier(first)] != nil {
+        continuation.resume()
+      } else {
+        loadEntered = continuation
+      }
+    }
+    #expect(presentCount == 1)
+    #expect(loadCount == 1)
+
+    let firstController = controllers[0]
+    let firstKey = ObjectIdentifier(firstController)
+    if dismissViaDelegate {
+      presenter.productViewControllerDidFinish(firstController)
+    } else {
+      presentedControllers.remove(firstKey)
+    }
+
+    let secondTap = Task {
+      await presenter.present(appID: 2, campaignToken: "more-apps", providerToken: nil)
+    }
+    await withCheckedContinuation { continuation in
+      if controllers.count >= 2, loadGates[ObjectIdentifier(controllers[1])] != nil {
+        continuation.resume()
+      } else {
+        loadEntered = continuation
+      }
+    }
+    #expect(presentCount == 2)
+    #expect(loadCount == 2)
+
+    let secondController = controllers[1]
+    let secondKey = ObjectIdentifier(secondController)
+
+    if staleLoadFails {
+      loadGates.removeValue(forKey: firstKey)?.resume(throwing: TestError.failed)
+    } else {
+      loadGates.removeValue(forKey: firstKey)?.resume(returning: ())
+    }
+    await firstTap.value
+
+    #expect(openedURLs.isEmpty)
+    #expect(dismissCount == (dismissViaDelegate ? 1 : 0))
+    #expect(presentedControllers.contains(secondKey))
+
+    await presenter.present(appID: 3, campaignToken: "more-apps", providerToken: nil)
+    #expect(presentCount == 2)
+    #expect(loadCount == 2)
+
+    loadGates.removeValue(forKey: secondKey)?.resume(returning: ())
+    await secondTap.value
+    #expect(openedURLs.isEmpty)
+  }
 }
 
 private enum TestError: Error {

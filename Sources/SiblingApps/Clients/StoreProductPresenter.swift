@@ -35,15 +35,28 @@ final class StoreProductPresenter: NSObject, SKStoreProductViewControllerDelegat
     )
   }
 
+  private struct ActivePresentation {
+    let id: UUID
+    weak var controller: SKStoreProductViewController?
+    var didAttach: Bool
+    var isLoading: Bool
+  }
+
   static let shared = StoreProductPresenter()
 
   private let dependencies: Dependencies
-  private var isPresenting = false
-  private weak var activeController: SKStoreProductViewController?
+  private var isOpeningWebURL = false
+  private var activePresentation: ActivePresentation?
 
-  private var hasActivePresentation: Bool {
-    guard let controller = activeController else { return false }
-    return dependencies.isControllerPresented(controller)
+  private var isBusy: Bool {
+    if isOpeningWebURL { return true }
+    guard let active = activePresentation, let controller = active.controller else {
+      return false
+    }
+    if active.didAttach {
+      return dependencies.isControllerPresented(controller)
+    }
+    return active.isLoading
   }
 
   override convenience init() {
@@ -56,12 +69,12 @@ final class StoreProductPresenter: NSObject, SKStoreProductViewControllerDelegat
   }
 
   func present(appID: Int, campaignToken: String, providerToken: String?) async {
-    guard !Task.isCancelled, !isPresenting, !hasActivePresentation else { return }
+    guard !Task.isCancelled, !isBusy else { return }
 
     let webURL = URL(string: "https://apps.apple.com/app/id\(appID)")!
     guard let presenter = dependencies.topViewController() else {
-      isPresenting = true
-      defer { isPresenting = false }
+      isOpeningWebURL = true
+      defer { isOpeningWebURL = false }
       await dependencies.openURL(webURL)
       return
     }
@@ -75,15 +88,27 @@ final class StoreProductPresenter: NSObject, SKStoreProductViewControllerDelegat
       return
     }
 
-    isPresenting = true
-    defer { isPresenting = false }
-
     // Present first, so that the sheet appears at once and shows a spinner while the page loads.
     let controller = dependencies.makeController()
     controller.delegate = self
-    activeController = controller
+    let presentationID = UUID()
+    activePresentation = ActivePresentation(
+      id: presentationID,
+      controller: controller,
+      didAttach: false,
+      isLoading: true
+    )
     dependencies.presentController(presenter, controller)
     let didAttach = dependencies.isControllerPresented(controller)
+    if activePresentation?.id == presentationID {
+      activePresentation?.didAttach = didAttach
+    }
+
+    defer {
+      if activePresentation?.id == presentationID {
+        activePresentation?.isLoading = false
+      }
+    }
 
     var parameters: [String: Any] = [
       SKStoreProductParameterITunesItemIdentifier: NSNumber(value: appID),
@@ -95,27 +120,25 @@ final class StoreProductPresenter: NSObject, SKStoreProductViewControllerDelegat
     do {
       try await dependencies.loadProduct(controller, parameters)
       if Task.isCancelled {
-        dismissIfActive(controller, didAttach: didAttach)
+        dismissIfActive(presentationID: presentationID, controller: controller, didAttach: didAttach)
       }
     } catch is CancellationError {
-      dismissIfActive(controller, didAttach: didAttach)
+      dismissIfActive(presentationID: presentationID, controller: controller, didAttach: didAttach)
     } catch {
       if Task.isCancelled {
-        dismissIfActive(controller, didAttach: didAttach)
+        dismissIfActive(presentationID: presentationID, controller: controller, didAttach: didAttach)
         return
       }
-      let wasDismissedByUser =
-        activeController !== controller
-        || (didAttach && !dependencies.isControllerPresented(controller))
-      if wasDismissedByUser {
-        if activeController === controller {
-          activeController = nil
-        }
+      guard activePresentation?.id == presentationID else { return }
+      if didAttach && !dependencies.isControllerPresented(controller) {
+        activePresentation = nil
         return
       }
       // The sheet cannot show some pages, for example an Apple TV app on iPhone. Use the web page.
-      activeController = nil
+      activePresentation = nil
       dependencies.dismissController(controller)
+      isOpeningWebURL = true
+      defer { isOpeningWebURL = false }
       await dependencies.openURL(webURL)
     }
   }
@@ -123,16 +146,20 @@ final class StoreProductPresenter: NSObject, SKStoreProductViewControllerDelegat
   nonisolated func productViewControllerDidFinish(_ viewController: SKStoreProductViewController) {
     // StoreKit calls this delegate method on the main thread.
     MainActor.assumeIsolated {
-      if activeController === viewController {
-        activeController = nil
+      if activePresentation?.controller === viewController {
+        activePresentation = nil
       }
       dependencies.dismissController(viewController)
     }
   }
 
-  private func dismissIfActive(_ controller: SKStoreProductViewController, didAttach: Bool) {
-    guard activeController === controller else { return }
-    activeController = nil
+  private func dismissIfActive(
+    presentationID: UUID,
+    controller: SKStoreProductViewController,
+    didAttach: Bool
+  ) {
+    guard activePresentation?.id == presentationID else { return }
+    activePresentation = nil
     if !didAttach || dependencies.isControllerPresented(controller) {
       dependencies.dismissController(controller)
     }
