@@ -74,8 +74,31 @@ public final class SiblingAppsViewModel {
   }
 
   private func apply(_ catalog: Catalog) {
-    state.apps = catalog.apps.filter { $0.bundleID != configuration.hostBundleID }
+    state.apps = ordered(catalog.apps)
     refreshInstalledApps()
+  }
+
+  private func ordered(_ apps: [CatalogApp]) -> [CatalogApp] {
+    let filtered = apps.filter { $0.bundleID != configuration.hostBundleID }
+    guard !configuration.prioritizedBundleIDs.isEmpty else { return filtered }
+
+    var priorityRank: [String: Int] = [:]
+    priorityRank.reserveCapacity(configuration.prioritizedBundleIDs.count)
+    for bundleID in configuration.prioritizedBundleIDs where priorityRank[bundleID] == nil {
+      priorityRank[bundleID] = priorityRank.count
+    }
+
+    let unprioritizedRank = priorityRank.count
+    return filtered.enumerated()
+      .sorted { lhs, rhs in
+        let lhsRank = priorityRank[lhs.element.bundleID] ?? unprioritizedRank
+        let rhsRank = priorityRank[rhs.element.bundleID] ?? unprioritizedRank
+        if lhsRank != rhsRank {
+          return lhsRank < rhsRank
+        }
+        return lhs.offset < rhs.offset
+      }
+      .map(\.element)
   }
 
   private func refreshInstalledApps() {

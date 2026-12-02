@@ -65,6 +65,26 @@
       "urlScheme": "tateemi"
     },
     {
+      "id": 6768992579,
+      "bundleID": "com.eaita.KidColor",
+      "name": {
+        "en": "ColorTalk"
+      },
+      "subtitle": {
+        "en": "ABC coloring for kids",
+        "ar": "تلوين وتعليم الحروف العربية"
+      },
+      "category": {
+        "en": "Education",
+        "ar": "تعليم"
+      },
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ],
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/51/b2/7b51b28a-4b1c-d5a8-b358-172c639d8e6a/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg"
+    },
+    {
       "id": 6766263673,
       "bundleID": "com.abdoelrhman.SwipeTheCapybara",
       "name": {
@@ -103,26 +123,6 @@
         "iPad"
       ],
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3c/74/f4/3c74f479-1521-d213-b08c-5517d517e4b9/AppIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/512x512bb.jpg"
-    },
-    {
-      "id": 6768992579,
-      "bundleID": "com.eaita.KidColor",
-      "name": {
-        "en": "ColorTalk"
-      },
-      "subtitle": {
-        "en": "ABC coloring for kids",
-        "ar": "تلوين الحروف للأطفال"
-      },
-      "category": {
-        "en": "Education",
-        "ar": "تعليم"
-      },
-      "platforms": [
-        "iPhone",
-        "iPad"
-      ],
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/51/b2/7b51b28a-4b1c-d5a8-b358-172c639d8e6a/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg"
     },
     {
       "id": 6776169783,

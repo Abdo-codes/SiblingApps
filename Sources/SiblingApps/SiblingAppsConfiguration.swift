@@ -18,6 +18,9 @@ public struct SiblingAppsConfiguration: Sendable {
   public var remoteCatalogRefreshInterval: Duration
   /// The number of apps in the Settings section.
   public var featuredCount: Int
+  /// Bundle IDs to move to the front of the catalog, in the given order.
+  /// Duplicate or unknown bundle IDs are ignored, and remaining apps keep their catalog order.
+  public var prioritizedBundleIDs: [String]
   /// App Store Connect shows this token in App Analytics > Sources.
   public var campaignToken: String
   /// Your App Store Connect provider ID. App Analytics needs it to attribute campaigns.
@@ -36,6 +39,7 @@ public struct SiblingAppsConfiguration: Sendable {
     remoteCatalogURL: URL? = nil,
     remoteCatalogRefreshInterval: Duration = .seconds(3600),
     featuredCount: Int = 3,
+    prioritizedBundleIDs: [String] = [],
     campaignToken: String = "more-apps",
     providerToken: String? = nil,
     catalogClient: CatalogClient = .live,
@@ -49,6 +53,7 @@ public struct SiblingAppsConfiguration: Sendable {
     self.remoteCatalogURL = remoteCatalogURL
     self.remoteCatalogRefreshInterval = remoteCatalogRefreshInterval
     self.featuredCount = featuredCount
+    self.prioritizedBundleIDs = prioritizedBundleIDs
     self.campaignToken = campaignToken
     self.providerToken = providerToken
     self.catalogClient = catalogClient
