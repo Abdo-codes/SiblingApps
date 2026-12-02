@@ -14,9 +14,9 @@ struct SiblingAppsViewModelTests {
     let model = Fixtures.viewModel()
     #expect(model.state.deviceApps.map(\.id) == [
       AppID.babaAbdo, AppID.honaElqahra, AppID.tateemi, AppID.colorTalk,
-      AppID.capybaraRush, AppID.angryNona, AppID.swingCoach,
+      AppID.capybaraRush, AppID.angryNona, AppID.swingCoach, AppID.tally,
     ])
-    #expect(model.state.otherDeviceApps.map(\.id) == [AppID.sajdah, AppID.tally, AppID.nightcap])
+    #expect(model.state.otherDeviceApps.map(\.id) == [AppID.sajdah, AppID.nightcap])
   }
 
   @Test func featuredAppsPutInstalledAppsLast() {
@@ -36,6 +36,7 @@ struct SiblingAppsViewModelTests {
     #expect(model.state.action(for: try app(AppID.babaAbdo)) == .get)
     #expect(model.state.action(for: try app(AppID.honaElqahra)) == .get)
     #expect(model.state.action(for: try app(AppID.capybaraRush)) == .get)
+    #expect(model.state.action(for: try app(AppID.tally)) == .get)
     #expect(model.state.action(for: try app(AppID.tateemi)) == .open)
     #expect(model.state.action(for: try app(AppID.sajdah)) == .view)
     #expect(model.state.action(for: try app(AppID.nightcap)) == .view)
@@ -177,10 +178,10 @@ struct SiblingAppsViewModelTests {
     }
     #expect(model.state.deviceApps.map(\.id) == [
       AppID.swingCoach, AppID.babaAbdo, AppID.honaElqahra, AppID.tateemi,
-      AppID.colorTalk, AppID.capybaraRush, AppID.angryNona,
+      AppID.colorTalk, AppID.capybaraRush, AppID.angryNona, AppID.tally,
     ])
     #expect(model.state.featuredApps.map(\.id) == [AppID.swingCoach, AppID.babaAbdo, AppID.honaElqahra])
-    #expect(model.state.otherDeviceApps.map(\.id) == [AppID.nightcap, AppID.sajdah, AppID.tally])
+    #expect(model.state.otherDeviceApps.map(\.id) == [AppID.nightcap, AppID.sajdah])
   }
 
   @Test func prioritizedBundleIDsPersistAcrossBundledCachedAndRemoteRefreshes() async {

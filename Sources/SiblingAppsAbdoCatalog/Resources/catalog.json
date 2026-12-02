@@ -17,7 +17,8 @@
         "ar": "الألعاب"
       },
       "platforms": [
-        "iPhone"
+        "iPhone",
+        "iPad"
       ],
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/95/9a/fd959a69-8bda-006e-29c8-e9c5166e61b9/AppIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/512x512bb.jpg"
     },
@@ -159,7 +160,8 @@
         "ar": "صحة ولياقة"
       },
       "platforms": [
-        "iPhone"
+        "iPhone",
+        "iPad"
       ],
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/18/10/d2/1810d20c-0c6a-505f-ce9c-90971df4ff07/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
     },
@@ -198,6 +200,7 @@
         "ar": "رياضة"
       },
       "platforms": [
+        "iPhone",
         "appleTV"
       ],
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a2/27/f6/a227f63a-a0df-66d8-f436-5291edcf4d0f/App_Icon-marketing.lsr/512x512bb.jpg"
