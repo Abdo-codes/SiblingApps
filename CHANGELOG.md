@@ -2,6 +2,16 @@
 
 This project uses [Semantic Versioning](https://semver.org). Before 1.0.0, a minor version can break the API.
 
+## 0.5.3
+
+### Added
+
+- `SiblingAppsConfiguration.prioritizedBundleIDs` lets a host app move specific catalog apps to the front in a chosen order across bundled, cached, and remote catalogs.
+
+### Changed
+
+- `SiblingAppsAbdoCatalog` moves ColorTalk to #4 (after Baba Abdo, Hona Elqahra, and Tateemi) and sharpens its Arabic subtitle.
+
 ## 0.5.2
 
 ### Added

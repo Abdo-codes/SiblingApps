@@ -71,7 +71,7 @@ You make more than one app. Each app can help people find the others. This packa
 
 ```swift
 dependencies: [
-  .package(url: "https://github.com/Abdo-codes/SiblingApps", from: "0.5.2"),
+  .package(url: "https://github.com/Abdo-codes/SiblingApps", from: "0.5.3"),
 ],
 targets: [
   .target(name: "MyApp", dependencies: [
@@ -141,6 +141,7 @@ SiblingAppsConfiguration(
 | `remoteCatalogURL` | `nil` | A hosted catalog. |
 | `remoteCatalogRefreshInterval` | 1 hour | The minimum time between two downloads of the hosted catalog. |
 | `featuredCount` | `3` | The number of apps in the Settings section. |
+| `prioritizedBundleIDs` | `[]` | Bundle IDs to move to the front of the catalog, in the given order. |
 | `campaignToken` | `"more-apps"` | App Store Connect shows it in App Analytics > Sources. |
 | `providerToken` | `nil` | Your provider ID. App Analytics needs it to attribute campaigns. |
 | `onEvent` | no-op | Gets a `SiblingAppsEvent` when the All Apps screen shows or a person taps an app. Send it to your own analytics. |

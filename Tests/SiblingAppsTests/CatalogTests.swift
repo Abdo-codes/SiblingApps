@@ -8,11 +8,16 @@ struct CatalogTests {
   @Test func bundledCatalogHasAllAppsInOrder() {
     #expect(
       Fixtures.bundledCatalog.apps.map(\.id) == [
-        AppID.babaAbdo, AppID.honaElqahra, AppID.tateemi, AppID.capybaraRush,
-        AppID.angryNona, AppID.colorTalk, AppID.wifiQR, AppID.swingCoach,
+        AppID.babaAbdo, AppID.honaElqahra, AppID.tateemi, AppID.colorTalk,
+        AppID.capybaraRush, AppID.angryNona, AppID.wifiQR, AppID.swingCoach,
         AppID.sajdah, AppID.tally, AppID.nightcap,
       ]
     )
+  }
+
+  @Test func colorTalkHasSharpenedArabicSubtitle() throws {
+    let colorTalk = try #require(Fixtures.bundledCatalog.apps.first { $0.id == AppID.colorTalk })
+    #expect(colorTalk.subtitle.values["ar"] == "تلوين وتعليم الحروف العربية")
   }
 
   @Test func bundledAppsHaveArabicSubtitlesAndCategories() {

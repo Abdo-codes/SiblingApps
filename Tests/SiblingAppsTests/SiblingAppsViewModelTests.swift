@@ -13,16 +13,16 @@ struct SiblingAppsViewModelTests {
   @Test func groupsAppsByDevice() {
     let model = Fixtures.viewModel()
     #expect(model.state.deviceApps.map(\.id) == [
-      AppID.babaAbdo, AppID.honaElqahra, AppID.tateemi, AppID.capybaraRush,
-      AppID.angryNona, AppID.colorTalk, AppID.swingCoach,
+      AppID.babaAbdo, AppID.honaElqahra, AppID.tateemi, AppID.colorTalk,
+      AppID.capybaraRush, AppID.angryNona, AppID.swingCoach,
     ])
     #expect(model.state.otherDeviceApps.map(\.id) == [AppID.sajdah, AppID.tally, AppID.nightcap])
   }
 
   @Test func featuredAppsPutInstalledAppsLast() {
     let model = Fixtures.viewModel()
-    #expect(model.state.featuredApps.map(\.id) == [AppID.babaAbdo, AppID.honaElqahra, AppID.capybaraRush])
-    #expect(model.state.folderApps.map(\.id) == [AppID.tateemi, AppID.angryNona, AppID.colorTalk, AppID.swingCoach])
+    #expect(model.state.featuredApps.map(\.id) == [AppID.babaAbdo, AppID.honaElqahra, AppID.colorTalk])
+    #expect(model.state.folderApps.map(\.id) == [AppID.tateemi, AppID.capybaraRush, AppID.angryNona, AppID.swingCoach])
   }
 
   @Test func featuredAppsUseInstalledAppsWhenNoOthersAreLeft() {
@@ -118,5 +118,111 @@ struct SiblingAppsViewModelTests {
     await model.send(.allAppsShown)
     #expect(opened.value == [URL(string: "tateemi://")!])
     #expect(events.value == [.appTapped(appID: AppID.tateemi, action: .open), .allAppsViewed])
+  }
+
+  @Test func prioritizedBundleIDsMoveMatchingAppsToFrontInOrder() {
+    let configuration = SiblingAppsConfiguration(
+      hostBundleID: Fixtures.hostBundleID,
+      hostAppName: "Wi-Fi QR",
+      catalog: .inline(Fixtures.bundledCatalog),
+      prioritizedBundleIDs: ["com.eaita.SwingCoach", "com.eaita.KidColor"],
+      catalogClient: .preview,
+      appLauncher: .preview
+    )
+    let model = SiblingAppsViewModel(configuration: configuration, devicePlatform: .iPhone)
+    #expect(model.state.apps.map(\.id) == [
+      AppID.swingCoach, AppID.colorTalk,
+      AppID.babaAbdo, AppID.honaElqahra, AppID.tateemi,
+      AppID.capybaraRush, AppID.angryNona,
+      AppID.sajdah, AppID.tally, AppID.nightcap,
+    ])
+    #expect(model.state.featuredApps.map(\.id) == [AppID.swingCoach, AppID.colorTalk, AppID.babaAbdo])
+  }
+
+  @Test func prioritizedBundleIDsIgnoreDuplicatesAndUnknownIDs() {
+    let model = Fixtures.viewModel {
+      $0.prioritizedBundleIDs = [
+        "com.example.unknown",
+        "com.eaita.KidColor",
+        "com.abdoelrhman.AngryNona",
+        "com.eaita.KidColor",
+        "",
+        "com.example.alsoUnknown",
+      ]
+    }
+    #expect(model.state.apps.map(\.id) == [
+      AppID.colorTalk, AppID.angryNona,
+      AppID.babaAbdo, AppID.honaElqahra, AppID.tateemi,
+      AppID.capybaraRush, AppID.swingCoach,
+      AppID.sajdah, AppID.tally, AppID.nightcap,
+    ])
+  }
+
+  @Test func prioritizedBundleIDsStillExcludeHostBundleID() {
+    let model = Fixtures.viewModel {
+      $0.prioritizedBundleIDs = [Fixtures.hostBundleID, "com.eaita.KidColor"]
+    }
+    #expect(!model.state.apps.map(\.id).contains(AppID.wifiQR))
+    #expect(model.state.apps.count == 10)
+    #expect(model.state.apps.first?.id == AppID.colorTalk)
+  }
+
+  @Test func prioritizedBundleIDsRespectPlatformFiltering() {
+    let model = Fixtures.viewModel(platform: .iPhone) {
+      $0.prioritizedBundleIDs = [
+        "com.abdocodes.nightcap",
+        "com.sajdahQuraan.app",
+        "com.eaita.SwingCoach",
+      ]
+    }
+    #expect(model.state.deviceApps.map(\.id) == [
+      AppID.swingCoach, AppID.babaAbdo, AppID.honaElqahra, AppID.tateemi,
+      AppID.colorTalk, AppID.capybaraRush, AppID.angryNona,
+    ])
+    #expect(model.state.featuredApps.map(\.id) == [AppID.swingCoach, AppID.babaAbdo, AppID.honaElqahra])
+    #expect(model.state.otherDeviceApps.map(\.id) == [AppID.nightcap, AppID.sajdah, AppID.tally])
+  }
+
+  @Test func prioritizedBundleIDsPersistAcrossBundledCachedAndRemoteRefreshes() async {
+    let priority = ["com.example.3", "com.example.1"]
+    let bundled = Catalog(schemaVersion: 1, apps: [Fixtures.app(1), Fixtures.app(2), Fixtures.app(3)])
+    let cached = Catalog(schemaVersion: 1, apps: [Fixtures.app(2), Fixtures.app(1), Fixtures.app(4), Fixtures.app(3)])
+    let remote = Catalog(
+      schemaVersion: 1,
+      apps: [
+        Fixtures.app(5),
+        Fixtures.app(1),
+        CatalogApp(
+          id: AppID.wifiQR,
+          bundleID: Fixtures.hostBundleID,
+          name: LocalizedText(["en": "Wi-Fi QR"]),
+          subtitle: LocalizedText(["en": "Share Wi-Fi"]),
+          category: LocalizedText(["en": "Utilities"]),
+          platforms: [.iPhone, .iPad]
+        ),
+        Fixtures.app(4),
+        Fixtures.app(3),
+      ]
+    )
+
+    let bundledOnlyModel = Fixtures.viewModel {
+      $0.catalog = .inline(bundled)
+      $0.prioritizedBundleIDs = priority
+    }
+    #expect(bundledOnlyModel.state.apps.map(\.id) == [3, 1, 2])
+
+    let saved = Locked<Catalog?>(nil)
+    let remoteModel = Fixtures.viewModel(remoteCatalogURL: URL(string: "https://example.com/catalog.json")) {
+      $0.catalog = .inline(bundled)
+      $0.prioritizedBundleIDs = priority + [Fixtures.hostBundleID]
+      $0.catalogClient.cached = { cached }
+      $0.catalogClient.fetch = { _ in remote }
+      $0.catalogClient.save = { catalog in saved.setValue(catalog) }
+    }
+    #expect(remoteModel.state.apps.map(\.id) == [3, 1, 2, 4])
+
+    await remoteModel.send(.refresh)
+    #expect(remoteModel.state.apps.map(\.id) == [3, 1, 5, 4])
+    #expect(saved.value == remote)
   }
 }
