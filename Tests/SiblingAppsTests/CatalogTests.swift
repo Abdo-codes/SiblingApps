@@ -74,6 +74,19 @@ struct CatalogTests {
     #expect(!Fixtures.app(1, platforms: [.mac]).runs(on: .iPhone))
   }
 
+  @Test func bundledAppsMatchLiveTargetPlatforms() throws {
+    let tally = try #require(Fixtures.bundledCatalog.apps.first { $0.id == AppID.tally })
+    #expect(tally.platforms == [.iPhone, .appleTV])
+    #expect(tally.runs(on: .iPhone))
+    #expect(tally.runs(on: .iPad))
+    #expect(tally.runs(on: .appleTV))
+
+    for id in [AppID.babaAbdo, AppID.honaElqahra, AppID.swingCoach] {
+      let app = try #require(Fixtures.bundledCatalog.apps.first { $0.id == id })
+      #expect(app.platforms == [.iPhone, .iPad])
+    }
+  }
+
   @Test func launchURLUsesTheScheme() {
     var app = Fixtures.app(1)
     #expect(app.launchURL == nil)

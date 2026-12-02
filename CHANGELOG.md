@@ -2,6 +2,13 @@
 
 This project uses [Semantic Versioning](https://semver.org). Before 1.0.0, a minor version can break the API.
 
+## 0.5.4
+
+### Fixed
+
+- `SiblingAppsAbdoCatalog` adds `iPhone` to Tally's supported platforms (`["iPhone", "appleTV"]`) so iPhone and iPad host apps show Tally as an installable iOS app (`Get`) alongside its Apple TV version.
+- `SiblingAppsAbdoCatalog` aligns Baba Abdo (`["iPhone", "iPad"]`) and SwingCoach (`["iPhone", "iPad"]`) platforms with their live App Store targets and syncs identically with `yoloabdo.com/apps/catalog.json`.
+
 ## 0.5.3
 
 ### Added
