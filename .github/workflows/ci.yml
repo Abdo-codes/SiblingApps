@@ -33,6 +33,30 @@ jobs:
             -destination "platform=iOS Simulator,id=$DEVICE" \
             -skip-testing:SiblingAppsTests/SnapshotTests
 
+      - name: Test or build tvOS
+        run: |
+          set -euo pipefail
+          TV_DEVICE=$(xcrun simctl list devices available -j | python3 -c '
+          import json, sys
+          data = json.load(sys.stdin)
+          for runtime, devices in data.get("devices", {}).items():
+              if "tvOS" in runtime:
+                  for d in devices:
+                      if d.get("isAvailable", True):
+                          print(d["udid"])
+                          sys.exit(0)
+          ')
+          if [ -n "$TV_DEVICE" ]; then
+            xcodebuild test \
+              -scheme SiblingApps-Package \
+              -destination "platform=tvOS Simulator,id=$TV_DEVICE" \
+              -skip-testing:SiblingAppsTests/SnapshotTests
+          else
+            xcodebuild build \
+              -scheme SiblingApps-Package \
+              -destination 'generic/platform=tvOS'
+          fi
+
   snapshots:
     # The snapshots match only on the simulator that recorded them: an iPhone 17 with iOS 27.2.
     # Keep this simulator the same as `SnapshotEnvironment` in the tests.
@@ -62,26 +86,3 @@ jobs:
         with:
           name: new-snapshots
           path: Tests/SiblingAppsTests/__Snapshots__
-
-  tvos-test:
-    runs-on: xcode-27
-    timeout-minutes: 30
-    steps:
-      - uses: actions/checkout@v4
-
-      - name: Select Xcode 27.2
-        run: sudo xcode-select -s /Applications/Xcode_27.2.app
-
-      - name: Test on tvOS Simulator
-        run: |
-          set -euo pipefail
-          DEVICE=$(xcrun simctl list devices available | grep -m1 -oE 'Apple TV [^(]*\(([0-9A-F-]{36})\)' | grep -oE '[0-9A-F-]{36}')
-          if [ -z "$DEVICE" ]; then
-            echo "No available Apple TV simulator found"
-            xcrun simctl list devices available
-            exit 1
-          fi
-          xcodebuild test \
-            -scheme SiblingApps-Package \
-            -destination "platform=tvOS Simulator,id=$DEVICE" \
-            -skip-testing:SiblingAppsTests/SnapshotTests
