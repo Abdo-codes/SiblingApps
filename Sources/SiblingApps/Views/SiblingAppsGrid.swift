@@ -1,3 +1,4 @@
+#if !os(tvOS)
 import SwiftUI
 
 /// The regular-width layout of `SiblingAppsView`: cards in adaptive columns, for iPad.
@@ -16,13 +17,16 @@ struct SiblingAppsGrid: View {
             .font(.subheadline)
             .foregroundStyle(.secondary)
         }
-        cardSection(viewModel.state.deviceApps, title: SectionTitles.thisDevice)
-        cardSection(viewModel.state.otherDeviceApps, title: SectionTitles.otherDevices(viewModel.state.otherDeviceApps))
+        cardSection(viewModel.state.deviceApps, title: SectionTitles.thisDevice(for: viewModel.state.devicePlatform))
+        cardSection(
+          viewModel.state.otherDeviceApps,
+          title: SectionTitles.otherDevices(viewModel.state.otherDeviceApps, excluding: viewModel.state.devicePlatform)
+        )
       }
       .padding(32)
       .frame(maxWidth: .infinity, alignment: .leading)
     }
-    .background(Color(.systemGroupedBackground))
+    .background(SiblingAppsColors.groupedBackground)
   }
 
   @ViewBuilder
@@ -47,7 +51,7 @@ struct SiblingAppsGrid: View {
               )
               .padding(16)
               .background(
-                Color(.secondarySystemGroupedBackground),
+                SiblingAppsColors.cardBackground,
                 in: .rect(cornerRadius: 14, style: .continuous)
               )
             }
@@ -60,3 +64,4 @@ struct SiblingAppsGrid: View {
     }
   }
 }
+#endif

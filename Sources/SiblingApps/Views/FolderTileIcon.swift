@@ -21,7 +21,7 @@ struct FolderTileIcon: View {
     }
     .frame(width: size, height: size)
     .background(
-      Color(.tertiarySystemFill),
+      SiblingAppsColors.tertiaryFill,
       in: .rect(cornerRadius: size * 0.2237, style: .continuous)
     )
     .accessibilityHidden(true)

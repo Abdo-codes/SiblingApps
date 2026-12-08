@@ -1,3 +1,4 @@
+#if !os(tvOS)
 import Foundation
 @testable import SiblingApps
 import StoreKit
@@ -494,3 +495,4 @@ private final class StubViewController: UIViewController {
   override var isBeingPresented: Bool { stubIsBeingPresented }
   override var isBeingDismissed: Bool { stubIsBeingDismissed }
 }
+#endif

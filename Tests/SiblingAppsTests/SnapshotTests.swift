@@ -1,3 +1,4 @@
+#if !os(tvOS)
 import SnapshotTesting
 import SwiftUI
 import Testing
@@ -224,3 +225,4 @@ struct SnapshotTests {
     }
   }
 }
+#endif

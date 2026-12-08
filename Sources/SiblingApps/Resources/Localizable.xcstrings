@@ -11,10 +11,34 @@
             "value": "تحميل"
           }
         },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laden"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Get"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obtener"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obtenir"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download"
           }
         }
       }
@@ -29,7 +53,31 @@
             "value": "فتح"
           }
         },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Öffnen"
+          }
+        },
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrir"
+          }
+        },
+        "nl": {
           "stringUnit": {
             "state": "translated",
             "value": "Open"
@@ -47,10 +95,34 @@
             "value": "عرض"
           }
         },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ansehen"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "View"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ver"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voir"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bekijk"
           }
         }
       }
@@ -64,10 +136,34 @@
             "value": "تم"
           }
         },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fertig"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Done"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Listo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gereed"
           }
         }
       }
@@ -82,10 +178,76 @@
             "value": "لأجهزة Apple TV"
           }
         },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Für Apple TV"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "For Apple TV"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para Apple TV"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pour Apple TV"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voor Apple TV"
+          }
+        }
+      }
+    },
+    "moreApps.group.iosAndMac": {
+      "comment": "Group of iPhone, iPad, and Mac apps on Apple TV",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لأجهزة iPhone و iPad و Mac"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Für iPhone, iPad & Mac"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "For iPhone, iPad & Mac"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para iPhone, iPad y Mac"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pour iPhone, iPad et Mac"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voor iPhone, iPad en Mac"
           }
         }
       }
@@ -100,10 +262,34 @@
             "value": "لأجهزة Mac"
           }
         },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Für Mac"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "For Mac"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para Mac"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pour Mac"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voor Mac"
           }
         }
       }
@@ -118,10 +304,34 @@
             "value": "لأجهزة Apple TV و Mac"
           }
         },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Für Apple TV & Mac"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "For Apple TV & Mac"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para Apple TV y Mac"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pour Apple TV et Mac"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voor Apple TV en Mac"
           }
         }
       }
@@ -136,10 +346,76 @@
             "value": "لأجهزة iPhone و iPad"
           }
         },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Für iPhone & iPad"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "For iPhone & iPad"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para iPhone y iPad"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pour iPhone et iPad"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voor iPhone en iPad"
+          }
+        }
+      }
+    },
+    "moreApps.qr.scan": {
+      "comment": "Instruction below the QR code on Apple TV",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "امسح الرمز باستخدام iPhone أو iPad لعرضه على App Store"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mit iPhone oder iPad scannen, um die App im App Store anzusehen"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scan with your iPhone or iPad to view on the App Store"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escanéalo con tu iPhone o iPad para verlo en el App Store"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scannez avec votre iPhone ou iPad pour voir sur l’App Store"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scan met je iPhone of iPad om in de App Store te bekijken"
           }
         }
       }
@@ -154,10 +430,34 @@
             "value": "من صُنع الفريق الصغير نفسه. جميعها مجانية للتجربة."
           }
         },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vom selben kleinen Team entwickelt. Alle kostenlos testbar."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Made by the same small team. All free to try."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Creadas por el mismo equipo pequeño. Todas gratis para probar."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Créées par la même petite équipe. Toutes à essayer gratuitement."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gemaakt door hetzelfde kleine team. Allemaal gratis te proberen."
           }
         }
       }
@@ -172,10 +472,34 @@
             "value": "المزيد من تطبيقاتنا"
           }
         },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Weitere Apps von uns"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "More apps by us"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Más apps nuestras"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nos autres apps"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meer apps van ons"
           }
         }
       }
@@ -190,10 +514,34 @@
             "value": "عرض كل التطبيقات"
           }
         },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle Apps ansehen"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "See All Apps"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ver todas las apps"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voir toutes les apps"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bekijk alle apps"
           }
         }
       }
@@ -208,10 +556,34 @@
             "value": "من صُنّاع %@"
           }
         },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Von den Machern von %@"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "From the makers of %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De los creadores de %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Par les créateurs de %@"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Van de makers van %@"
           }
         }
       }
@@ -226,10 +598,34 @@
             "value": "المزيد من التطبيقات"
           }
         },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Weitere Apps"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "More Apps"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Más apps"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autres apps"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meer apps"
           }
         }
       }

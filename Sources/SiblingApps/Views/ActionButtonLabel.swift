@@ -7,15 +7,39 @@ struct ActionButtonLabel: View {
 
   var body: some View {
     title
-      .font(.subheadline.bold())
+      .font(buttonFont)
       .lineLimit(1)
-      .padding(.horizontal, 12)
-      .frame(minWidth: minWidth, minHeight: 30)
+      .padding(.horizontal, horizontalPadding)
+      .frame(minWidth: minWidth, minHeight: minHeight)
       .foregroundStyle(action == .open ? AnyShapeStyle(.white) : AnyShapeStyle(.tint))
       .background {
-        Capsule().fill(action == .open ? AnyShapeStyle(.tint) : AnyShapeStyle(Color(.tertiarySystemFill)))
+        Capsule().fill(action == .open ? AnyShapeStyle(.tint) : AnyShapeStyle(SiblingAppsColors.tertiaryFill))
       }
       .fixedSize()
+  }
+
+  private var buttonFont: Font {
+    #if os(tvOS)
+    .callout.bold()
+    #else
+    .subheadline.bold()
+    #endif
+  }
+
+  private var horizontalPadding: CGFloat {
+    #if os(tvOS)
+    18
+    #else
+    12
+    #endif
+  }
+
+  private var minHeight: CGFloat {
+    #if os(tvOS)
+    42
+    #else
+    30
+    #endif
   }
 
   private var title: Text {

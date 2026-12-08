@@ -83,11 +83,10 @@ struct AppRow: View {
   /// The category, or the platform for an app that does not run on this device.
   @ViewBuilder
   private var detail: some View {
-    if !app.runs(on: devicePlatform),
-      let platform = app.platforms.first(where: { $0 != .iPhone && $0 != .iPad }) {
+    if let badge = app.secondaryPlatformBadge(for: devicePlatform) {
       HStack(alignment: dynamicTypeSize.isAccessibilitySize ? .firstTextBaseline : .center, spacing: 4) {
-        Image(systemName: platform.systemImage)
-        Text(platform.displayName)
+        Image(systemName: badge.systemImage)
+        Text(badge.label)
       }
     } else {
       Text(app.category.resolved(for: locale))

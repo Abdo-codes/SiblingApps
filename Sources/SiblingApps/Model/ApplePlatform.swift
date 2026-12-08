@@ -10,7 +10,11 @@ public enum ApplePlatform: String, Sendable, Hashable, CaseIterable {
   /// The platform of the device that runs the host app.
   @MainActor
   public static var current: ApplePlatform {
+    #if os(tvOS)
+    .appleTV
+    #else
     UIDevice.current.userInterfaceIdiom == .pad ? .iPad : .iPhone
+    #endif
   }
 
   /// The brand name. Apple does not translate these names.
