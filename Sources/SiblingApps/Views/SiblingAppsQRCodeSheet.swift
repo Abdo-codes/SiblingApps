@@ -52,16 +52,35 @@ struct SiblingAppsQRCodeSheet: View {
         .frame(maxWidth: 640)
 
       Button(action: onDismiss) {
-        Text("moreApps.done", bundle: .module)
-          .font(.callout.bold())
-          .frame(minWidth: 200)
+        TVDoneButtonLabel()
       }
+      .buttonStyle(SiblingAppsTVButtonStyle())
       .focused($isDoneFocused)
     }
     .padding(60)
     .frame(maxWidth: .infinity, maxHeight: .infinity)
+    .background(Color(red: 0.06, green: 0.06, blue: 0.08).ignoresSafeArea())
     .onAppear { isDoneFocused = true }
     .onExitCommand { onDismiss() }
+  }
+}
+
+private struct TVDoneButtonLabel: View {
+  @Environment(\.isFocused) private var isFocused
+
+  var body: some View {
+    Text("moreApps.done", bundle: .module)
+      .font(.callout.bold())
+      .foregroundStyle(isFocused ? Color.black : Color.white)
+      .padding(.horizontal, 36)
+      .padding(.vertical, 14)
+      .frame(minWidth: 200)
+      .background(
+        RoundedRectangle(cornerRadius: 14, style: .continuous)
+          .fill(isFocused ? Color.white : Color.white.opacity(0.16))
+      )
+      .scaleEffect(isFocused ? 1.04 : 1.0)
+      .animation(.easeInOut(duration: 0.15), value: isFocused)
   }
 }
 
