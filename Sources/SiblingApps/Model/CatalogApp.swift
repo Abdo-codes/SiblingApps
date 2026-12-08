@@ -47,6 +47,24 @@ public struct CatalogApp: Sendable, Hashable, Identifiable, Codable {
     urlScheme.flatMap { URL(string: "\($0)://") }
   }
 
+  /// Platform icon and label when this app does not run on `devicePlatform`.
+  func secondaryPlatformBadge(for devicePlatform: ApplePlatform) -> (systemImage: String, label: String)? {
+    guard !runs(on: devicePlatform) else { return nil }
+    if devicePlatform == .appleTV {
+      if platforms.contains(.iPhone) && platforms.contains(.iPad) {
+        return (ApplePlatform.iPhone.systemImage, "iPhone & iPad")
+      }
+      if let other = platforms.first(where: { $0 != .appleTV }) {
+        return (other.systemImage, other.displayName)
+      }
+      return nil
+    }
+    guard let other = platforms.first(where: { $0 != .iPhone && $0 != .iPad }) else {
+      return nil
+    }
+    return (other.systemImage, other.displayName)
+  }
+
   private enum CodingKeys: String, CodingKey {
     case id, bundleID, name, subtitle, category, platforms, iconURL, urlScheme
   }

@@ -1,3 +1,4 @@
+#if !os(tvOS)
 import StoreKit
 import UIKit
 
@@ -175,3 +176,4 @@ final class StoreProductPresenter: NSObject, SKStoreProductViewControllerDelegat
     return top
   }
 }
+#endif

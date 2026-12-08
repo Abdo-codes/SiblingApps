@@ -5,6 +5,8 @@ extension SiblingAppsViewModel {
     case refresh
     /// Opens an installed app, or else shows its App Store page.
     case appTapped(CatalogApp)
+    /// Dismisses the App Store QR sheet shown on Apple TV.
+    case dismissQRCode
     /// The All Apps screen is on screen.
     case allAppsShown
   }

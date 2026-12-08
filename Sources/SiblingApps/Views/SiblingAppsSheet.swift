@@ -24,6 +24,9 @@ public struct SiblingAppsSheet: View {
   private var viewModel: SiblingAppsViewModel { box.viewModel }
 
   public var body: some View {
+    #if os(tvOS)
+    SiblingAppsTVView(viewModel: viewModel, onDismiss: { dismiss() })
+    #else
     NavigationStack {
       SiblingAppsView(viewModel: viewModel)
         .toolbar {
@@ -36,5 +39,6 @@ public struct SiblingAppsSheet: View {
           }
         }
     }
+    #endif
   }
 }

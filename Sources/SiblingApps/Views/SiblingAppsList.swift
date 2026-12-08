@@ -1,3 +1,4 @@
+#if !os(tvOS)
 import SwiftUI
 
 /// The compact-width layout of `SiblingAppsView`: grouped rows, one group for each kind of device.
@@ -13,8 +14,11 @@ struct SiblingAppsList: View {
         .listRowInsets(EdgeInsets())
         .listRowSeparator(.hidden)
 
-      appSection(viewModel.state.deviceApps, title: SectionTitles.thisDevice)
-      appSection(viewModel.state.otherDeviceApps, title: SectionTitles.otherDevices(viewModel.state.otherDeviceApps))
+      appSection(viewModel.state.deviceApps, title: SectionTitles.thisDevice(for: viewModel.state.devicePlatform))
+      appSection(
+        viewModel.state.otherDeviceApps,
+        title: SectionTitles.otherDevices(viewModel.state.otherDeviceApps, excluding: viewModel.state.devicePlatform)
+      )
     }
     .listStyle(.insetGrouped)
   }
@@ -42,3 +46,4 @@ struct SiblingAppsList: View {
     }
   }
 }
+#endif

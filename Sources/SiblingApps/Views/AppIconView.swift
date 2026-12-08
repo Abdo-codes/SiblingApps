@@ -26,7 +26,7 @@ struct AppIconView: View {
       AsyncImage(url: app.iconURL) { image in
         image.resizable()
       } placeholder: {
-        Color(.tertiarySystemFill)
+        SiblingAppsColors.tertiaryFill
       }
     }
   }

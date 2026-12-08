@@ -4,7 +4,7 @@ import PackageDescription
 let package = Package(
   name: "SiblingApps",
   defaultLocalization: "en",
-  platforms: [.iOS(.v17)],
+  platforms: [.iOS(.v17), .tvOS(.v17)],
   products: [
     .library(name: "SiblingApps", targets: ["SiblingApps"]),
     .library(name: "SiblingAppsAbdoCatalog", targets: ["SiblingAppsAbdoCatalog"]),

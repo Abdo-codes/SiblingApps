@@ -9,7 +9,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/SwiftPM-compatible-brightgreen" alt="SwiftPM compatible">
-  <img src="https://img.shields.io/badge/platforms-iOS%2017%2B-blue" alt="Platforms: iOS 17+">
+  <img src="https://img.shields.io/badge/platforms-iOS%2017%2B%20%7C%20tvOS%2017%2B-blue" alt="Platforms: iOS 17+ | tvOS 17+">
   <img src="https://img.shields.io/badge/Swift-6.0-orange" alt="Swift 6.0">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-black" alt="License: MIT"></a>
   <a href="https://github.com/Abdo-codes/SiblingApps/actions/workflows/ci.yml"><img src="https://github.com/Abdo-codes/SiblingApps/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
@@ -21,11 +21,11 @@
   <img src="Tests/SiblingAppsTests/__Snapshots__/SnapshotTests/settingsSection-_.dark.png" alt="The Settings section in dark mode" width="260">
 </p>
 
-You make more than one app. Each app can help people find the others. This package adds a small "More apps by us" section to Settings, a full list of your apps, and the App Store sheet. It works on iPhone and iPad, in English and Arabic (RTL), and in light and dark mode.
+You make more than one app. Each app can help people find the others. This package adds a small "More apps by us" section to Settings, a full list of your apps, and the App Store sheet. It works on iPhone, iPad, and Apple TV, in English, Arabic (RTL), German, Spanish, French, and Dutch, and in light and dark mode.
 
 - **Settings section:** your featured apps and a "See All Apps" row.
-- **All Apps screen:** a list on iPhone and a grid of cards on iPad. Apple TV and Mac apps are in their own group.
-- **In-app App Store page:** a tap opens the App Store sheet. If the app is installed, the tap opens the app.
+- **All Apps screen:** a list on iPhone, a grid of cards on iPad, and a focus-driven grid on Apple TV (with scannable App Store QR codes for iPhone, iPad, and Mac apps).
+- **In-app App Store page:** a tap opens the App Store sheet on iOS or the TV App Store page on Apple TV. If the app is installed, the tap opens the app.
 - **No self-promotion:** the package hides the app that shows the section.
 - **Remote catalog:** add a new app to a JSON file on your server. It appears without an app update.
 
@@ -71,7 +71,7 @@ You make more than one app. Each app can help people find the others. This packa
 
 ```swift
 dependencies: [
-  .package(url: "https://github.com/Abdo-codes/SiblingApps", from: "0.5.5"),
+  .package(url: "https://github.com/Abdo-codes/SiblingApps", from: "0.6.0"),
 ],
 targets: [
   .target(name: "MyApp", dependencies: [
@@ -230,7 +230,7 @@ The order of `apps` is the display order. The package skips an entry that does n
 
 ## Requirements
 
-- iOS 17 or later (iPhone and iPad)
+- iOS 17 or later (iPhone and iPad) and tvOS 17 or later (Apple TV)
 - Swift 6 (Xcode 16 or later)
 - No third-party dependencies
 

@@ -2,6 +2,13 @@
 
 This project uses [Semantic Versioning](https://semver.org). Before 1.0.0, a minor version can break the API.
 
+## 0.6.0
+
+### Added
+
+- Support for `tvOS` 17+, including `ApplePlatform.current == .appleTV`, `SiblingAppsTVView` 10-foot focus grid layout, TV App Store deep-linking (`com.apple.TVAppStore`), and `SiblingAppsQRCodeSheet` scannable App Store QR codes for non-tvOS apps.
+- German (`de`), Spanish (`es`), French (`fr`), and Dutch (`nl`) translations across all `Localizable.xcstrings` entries, plus `moreApps.group.iosAndMac` and `moreApps.qr.scan`.
+
 ## 0.5.5
 
 ### Added

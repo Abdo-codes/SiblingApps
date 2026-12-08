@@ -5,8 +5,10 @@ import SwiftUI
 /// `SiblingAppsSection` pushes this screen. You can also push or present it yourself.
 public struct SiblingAppsView: View {
   @State private var box: ViewModelBox
+  #if !os(tvOS)
   @Environment(\.horizontalSizeClass) private var horizontalSizeClass
   @Environment(\.scenePhase) private var scenePhase
+  #endif
 
   public init(configuration: SiblingAppsConfiguration = SiblingAppsConfiguration()) {
     _box = State(initialValue: ViewModelBox(configuration: configuration))
@@ -20,6 +22,9 @@ public struct SiblingAppsView: View {
   private var viewModel: SiblingAppsViewModel { box.viewModel }
 
   public var body: some View {
+    #if os(tvOS)
+    SiblingAppsTVView(viewModel: viewModel)
+    #else
     Group {
       if horizontalSizeClass == .regular {
         SiblingAppsGrid(viewModel: viewModel)
@@ -37,5 +42,6 @@ public struct SiblingAppsView: View {
       }
     }
     .onAppear { Task { await viewModel.send(.allAppsShown) } }
+    #endif
   }
 }

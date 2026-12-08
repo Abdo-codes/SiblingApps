@@ -30,6 +30,8 @@ public final class SiblingAppsViewModel {
       await refresh()
     case let .appTapped(app):
       await perform(app)
+    case .dismissQRCode:
+      state.presentedQRCodeApp = nil
     case .allAppsShown:
       configuration.onEvent(.allAppsViewed)
     }
@@ -68,6 +70,9 @@ public final class SiblingAppsViewModel {
     configuration.onEvent(.appTapped(appID: app.id, action: action))
     if action == .open, let url = app.launchURL {
       await configuration.appLauncher.open(url)
+    } else if action == .view && state.devicePlatform == .appleTV {
+      // Apple TV has no browser and TV App Store cannot open iPhone/iPad/Mac pages.
+      state.presentedQRCodeApp = app
     } else {
       await configuration.appLauncher.showProductPage(app.id, configuration.campaignToken, configuration.providerToken)
     }
