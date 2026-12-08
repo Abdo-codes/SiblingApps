@@ -30,6 +30,8 @@ struct SiblingAppsTVView: View {
     }
     .ignoresSafeArea(edges: .horizontal)
     .background(Color(red: 0.06, green: 0.06, blue: 0.08).ignoresSafeArea())
+    .environment(\.colorScheme, .dark)
+    .preferredColorScheme(.dark)
     .fullScreenCover(item: qrAppBinding) { app in
       SiblingAppsQRCodeSheet(
         app: app,
