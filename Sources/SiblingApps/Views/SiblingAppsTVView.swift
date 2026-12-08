@@ -6,14 +6,8 @@ struct SiblingAppsTVView: View {
   let viewModel: SiblingAppsViewModel
   var onDismiss: (() -> Void)?
 
-  @Environment(\.locale) private var locale
   @Environment(\.scenePhase) private var scenePhase
   @FocusState private var focusedAppID: Int?
-
-  private let columns = [
-    GridItem(.flexible(), spacing: 36),
-    GridItem(.flexible(), spacing: 36),
-  ]
 
   var body: some View {
     ScrollView {
@@ -35,6 +29,9 @@ struct SiblingAppsTVView: View {
       .frame(maxWidth: .infinity, alignment: .leading)
     }
     .ignoresSafeArea(edges: .horizontal)
+    .background(Color(red: 0.06, green: 0.06, blue: 0.08).ignoresSafeArea())
+    .environment(\.colorScheme, .dark)
+    .preferredColorScheme(.dark)
     .fullScreenCover(item: qrAppBinding) { app in
       SiblingAppsQRCodeSheet(
         app: app,
@@ -90,9 +87,9 @@ struct SiblingAppsTVView: View {
 
       if let onDismiss {
         Button(action: onDismiss) {
-          Image(systemName: "xmark")
-            .font(.body.weight(.semibold))
+          TVCloseButtonLabel()
         }
+        .buttonStyle(SiblingAppsTVButtonStyle())
         .accessibilityLabel(Text("moreApps.done", bundle: .module))
       }
     }
@@ -102,32 +99,59 @@ struct SiblingAppsTVView: View {
   @ViewBuilder
   private func appSection(_ apps: [CatalogApp], title: Text, iconSize: CGFloat) -> some View {
     if !apps.isEmpty {
+      let rows = stride(from: 0, to: apps.count, by: 2).map { index in
+        Array(apps[index..<min(index + 2, apps.count)])
+      }
       VStack(alignment: .leading, spacing: 20) {
         title
           .font(.headline)
           .foregroundStyle(.secondary)
           .accessibilityAddTraits(.isHeader)
 
-        LazyVGrid(columns: columns, spacing: 36) {
-          ForEach(apps) { app in
-            Button {
-              Task { await viewModel.send(.appTapped(app)) }
-            } label: {
-              tvCardContent(app: app, iconSize: iconSize)
+        VStack(spacing: 36) {
+          ForEach(Array(rows.enumerated()), id: \.offset) { _, row in
+            HStack(spacing: 36) {
+              ForEach(row) { app in
+                Button {
+                  Task { await viewModel.send(.appTapped(app)) }
+                } label: {
+                  TVAppCardLabel(
+                    app: app,
+                    action: viewModel.state.action(for: app),
+                    devicePlatform: viewModel.state.devicePlatform,
+                    iconBundle: viewModel.configuration.iconBundle,
+                    iconSize: iconSize
+                  )
+                }
+                .buttonStyle(SiblingAppsTVButtonStyle())
+                .focused($focusedAppID, equals: app.id)
+              }
+              if row.count == 1 {
+                Color.clear.frame(maxWidth: .infinity, maxHeight: 1)
+              }
             }
-            .buttonStyle(.card)
-            .focused($focusedAppID, equals: app.id)
           }
         }
         .focusSection()
       }
     }
   }
+}
 
-  private func tvCardContent(app: CatalogApp, iconSize: CGFloat) -> some View {
-    let action = viewModel.state.action(for: app)
-    return HStack(spacing: 24) {
-      AppIconView(app: app, size: iconSize, bundle: viewModel.configuration.iconBundle)
+private struct TVAppCardLabel: View {
+  let app: CatalogApp
+  let action: AppAction
+  let devicePlatform: ApplePlatform
+  let iconBundle: Bundle?
+  let iconSize: CGFloat
+
+  @Environment(\.isFocused) private var isFocused
+  @Environment(\.locale) private var locale
+
+  var body: some View {
+    let shape = RoundedRectangle(cornerRadius: 20, style: .continuous)
+    HStack(spacing: 24) {
+      AppIconView(app: app, size: iconSize, bundle: iconBundle)
 
       VStack(alignment: .leading, spacing: 6) {
         Text(app.name.resolved(for: locale))
@@ -138,7 +162,7 @@ struct SiblingAppsTVView: View {
           .font(.callout)
           .foregroundStyle(.secondary)
           .lineLimit(2)
-        if let badge = app.secondaryPlatformBadge(for: viewModel.state.devicePlatform) {
+        if let badge = app.secondaryPlatformBadge(for: devicePlatform) {
           HStack(spacing: 6) {
             Image(systemName: badge.systemImage)
             Text(badge.label)
@@ -159,7 +183,33 @@ struct SiblingAppsTVView: View {
     }
     .padding(28)
     .frame(maxWidth: .infinity, alignment: .leading)
+    .background(shape.fill(Color.white.opacity(isFocused ? 0.18 : 0.08)))
+    .overlay(
+      shape.strokeBorder(
+        Color.white.opacity(isFocused ? 0.45 : 0.10),
+        lineWidth: isFocused ? 2 : 1
+      )
+    )
+    .scaleEffect(isFocused ? 1.03 : 1.0)
+    .shadow(
+      color: .black.opacity(isFocused ? 0.45 : 0.15),
+      radius: isFocused ? 18 : 6,
+      y: isFocused ? 8 : 3
+    )
+    .animation(.easeInOut(duration: 0.15), value: isFocused)
     .accessibilityElement(children: .combine)
+  }
+}
+
+private struct TVCloseButtonLabel: View {
+  @Environment(\.isFocused) private var isFocused
+
+  var body: some View {
+    Image(systemName: "xmark.circle.fill")
+      .font(.system(size: 38))
+      .foregroundStyle(isFocused ? Color.primary : Color.secondary)
+      .scaleEffect(isFocused ? 1.15 : 1.0)
+      .animation(.easeInOut(duration: 0.15), value: isFocused)
   }
 }
 #endif

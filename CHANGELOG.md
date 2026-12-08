@@ -2,6 +2,12 @@
 
 This project uses [Semantic Versioning](https://semver.org). Before 1.0.0, a minor version can break the API.
 
+## 0.6.1
+
+### Fixed
+
+- Replaced tvOS system `.card` and default close/done button chrome with zero-chrome `SiblingAppsTVButtonStyle` and explicit focus-aware dark card platters in an eager 2-column grid on `SiblingAppsTVView` and `SiblingAppsQRCodeSheet`, ensuring reliable rendering across both Apple TV hardware and snapshot harnesses.
+
 ## 0.6.0
 
 ### Added
