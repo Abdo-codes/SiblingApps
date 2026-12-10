@@ -29,6 +29,12 @@
             "value": "Obtener"
           }
         },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دریافت"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "translated",
@@ -39,6 +45,24 @@
           "stringUnit": {
             "state": "translated",
             "value": "Download"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pobierz"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Загрузить"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "İndir"
           }
         }
       }
@@ -71,6 +95,12 @@
             "value": "Abrir"
           }
         },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "باز کردن"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "translated",
@@ -81,6 +111,24 @@
           "stringUnit": {
             "state": "translated",
             "value": "Open"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otwórz"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Открыть"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aç"
           }
         }
       }
@@ -113,6 +161,12 @@
             "value": "Ver"
           }
         },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مشاهده"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "translated",
@@ -123,6 +177,24 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bekijk"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zobacz"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Посмотреть"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Görüntüle"
           }
         }
       }
@@ -154,6 +226,12 @@
             "value": "Listo"
           }
         },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تمام"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "translated",
@@ -164,6 +242,24 @@
           "stringUnit": {
             "state": "translated",
             "value": "Gereed"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gotowe"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Готово"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bitti"
           }
         }
       }
@@ -196,6 +292,12 @@
             "value": "Para Apple TV"
           }
         },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "برای اپل تی‌وی"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "translated",
@@ -206,6 +308,24 @@
           "stringUnit": {
             "state": "translated",
             "value": "Voor Apple TV"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Na Apple TV"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Для Apple TV"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple TV için"
           }
         }
       }
@@ -238,6 +358,12 @@
             "value": "Para iPhone, iPad y Mac"
           }
         },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "برای آیفون، آیپد و مک"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "translated",
@@ -248,6 +374,24 @@
           "stringUnit": {
             "state": "translated",
             "value": "Voor iPhone, iPad en Mac"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Na iPhone’a, iPada i Maca"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Для iPhone, iPad и Mac"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone, iPad ve Mac için"
           }
         }
       }
@@ -280,6 +424,12 @@
             "value": "Para Mac"
           }
         },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "برای مک"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "translated",
@@ -290,6 +440,24 @@
           "stringUnit": {
             "state": "translated",
             "value": "Voor Mac"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Na Maca"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Для Mac"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac için"
           }
         }
       }
@@ -322,6 +490,12 @@
             "value": "Para Apple TV y Mac"
           }
         },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "برای اپل تی‌وی و مک"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "translated",
@@ -332,6 +506,24 @@
           "stringUnit": {
             "state": "translated",
             "value": "Voor Apple TV en Mac"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Na Apple TV i Maca"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Для Apple TV и Mac"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple TV ve Mac için"
           }
         }
       }
@@ -364,6 +556,12 @@
             "value": "Para iPhone y iPad"
           }
         },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "برای آیفون و آیپد"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "translated",
@@ -374,6 +572,24 @@
           "stringUnit": {
             "state": "translated",
             "value": "Voor iPhone en iPad"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Na iPhone’a i iPada"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Для iPhone и iPad"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone ve iPad için"
           }
         }
       }
@@ -406,6 +622,12 @@
             "value": "Escanéalo con tu iPhone o iPad para verlo en el App Store"
           }
         },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "برای مشاهده در اپ استور، با آیفون یا آیپد اسکن کنید"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "translated",
@@ -416,6 +638,24 @@
           "stringUnit": {
             "state": "translated",
             "value": "Scan met je iPhone of iPad om in de App Store te bekijken"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zeskanuj iPhone’em lub iPadem, aby otworzyć w App Store"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Отсканируйте код на iPhone или iPad, чтобы открыть страницу в App Store"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App Store’da görmek için iPhone veya iPad’inle tara"
           }
         }
       }
@@ -448,6 +688,12 @@
             "value": "Creadas por el mismo equipo pequeño. Todas gratis para probar."
           }
         },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ساختهٔ همان تیم کوچک. امتحان کردن همهٔ برنامه‌ها رایگان است."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "translated",
@@ -458,6 +704,24 @@
           "stringUnit": {
             "state": "translated",
             "value": "Gemaakt door hetzelfde kleine team. Allemaal gratis te proberen."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Od tego samego małego zespołu. Wszystkie aplikacje możesz wypróbować bezpłatnie."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "От той же небольшой команды. Все приложения можно попробовать бесплатно."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aynı küçük ekibin ürünü. Tümünü ücretsiz deneyebilirsin."
           }
         }
       }
@@ -490,6 +754,12 @@
             "value": "Más apps nuestras"
           }
         },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "برنامه‌های دیگر ما"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "translated",
@@ -500,6 +770,24 @@
           "stringUnit": {
             "state": "translated",
             "value": "Meer apps van ons"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inne nasze aplikacje"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Другие наши приложения"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diğer uygulamalarımız"
           }
         }
       }
@@ -532,6 +820,12 @@
             "value": "Ver todas las apps"
           }
         },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مشاهدهٔ همهٔ برنامه‌ها"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "translated",
@@ -542,6 +836,24 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bekijk alle apps"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zobacz wszystkie aplikacje"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Все приложения"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tüm Uygulamaları Gör"
           }
         }
       }
@@ -574,6 +886,12 @@
             "value": "De los creadores de %@"
           }
         },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "از سازندگان %@"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "translated",
@@ -584,6 +902,24 @@
           "stringUnit": {
             "state": "translated",
             "value": "Van de makers van %@"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Od twórców %@"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "От создателей %@"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ yapımcılarından"
           }
         }
       }
@@ -616,6 +952,12 @@
             "value": "Más apps"
           }
         },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "برنامه‌های بیشتر"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "translated",
@@ -626,6 +968,24 @@
           "stringUnit": {
             "state": "translated",
             "value": "Meer apps"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Więcej aplikacji"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Больше приложений"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Daha Fazla Uygulama"
           }
         }
       }
