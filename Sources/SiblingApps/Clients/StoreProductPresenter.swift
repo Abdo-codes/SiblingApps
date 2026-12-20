@@ -72,7 +72,11 @@ final class StoreProductPresenter: NSObject, SKStoreProductViewControllerDelegat
   func present(appID: Int, campaignToken: String, providerToken: String?) async {
     guard !Task.isCancelled, !isBusy else { return }
 
-    let webURL = URL(string: "https://apps.apple.com/app/id\(appID)")!
+    let webURL = AppLauncherClient.webAppStoreURL(
+      appID: appID,
+      campaignToken: campaignToken,
+      providerToken: providerToken
+    )
     guard let presenter = dependencies.topViewController() else {
       isOpeningWebURL = true
       defer { isOpeningWebURL = false }
