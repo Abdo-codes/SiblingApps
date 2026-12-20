@@ -174,11 +174,11 @@ struct StoreProductPresenterTests {
     }
 
     await presenter.present(appID: 99, campaignToken: "more-apps", providerToken: nil)
-    #expect(openedURLs == [URL(string: "https://apps.apple.com/app/id42")!])
+    #expect(openedURLs == [URL(string: "https://apps.apple.com/app/id42?mt=8&ct=more-apps")!])
 
     openGate?.resume()
     await firstTap.value
-    #expect(openedURLs == [URL(string: "https://apps.apple.com/app/id42")!])
+    #expect(openedURLs == [URL(string: "https://apps.apple.com/app/id42?mt=8&ct=more-apps")!])
   }
 
   @Test func loadErrorDismissesActiveSheetAndFallsBackToWebURL() async {
@@ -206,10 +206,10 @@ struct StoreProductPresenterTests {
       )
     )
 
-    await presenter.present(appID: 77, campaignToken: "more-apps", providerToken: nil)
+    await presenter.present(appID: 77, campaignToken: "more-apps", providerToken: "118222814")
     #expect(presentCount == 1)
     #expect(dismissCount == 1)
-    #expect(openedURLs == [URL(string: "https://apps.apple.com/app/id77")!])
+    #expect(openedURLs == [URL(string: "https://apps.apple.com/app/id77?mt=8&ct=more-apps&pt=118222814")!])
 
     await presenter.present(appID: 78, campaignToken: "more-apps", providerToken: nil)
     #expect(presentCount == 2)
