@@ -17,7 +17,7 @@ struct TVOSSupportTests {
 
     #expect(!model.state.apps.map(\.id).contains(AppID.tally))
     #expect(model.state.deviceApps.map(\.id) == [AppID.sajdah])
-    #expect(model.state.otherDeviceApps.count == 9)
+    #expect(model.state.otherDeviceApps.count == 8)
     #expect(model.state.otherDeviceApps.map(\.id).contains(AppID.nightcap))
     #expect(model.state.otherDeviceApps.map(\.id).contains(AppID.babaAbdo))
   }

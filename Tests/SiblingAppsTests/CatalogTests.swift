@@ -9,7 +9,7 @@ struct CatalogTests {
     #expect(
       Fixtures.bundledCatalog.apps.map(\.id) == [
         AppID.babaAbdo, AppID.honaElqahra, AppID.tateemi, AppID.colorTalk,
-        AppID.capybaraRush, AppID.angryNona, AppID.wifiQR, AppID.swingCoach,
+        AppID.angryNona, AppID.wifiQR, AppID.swingCoach,
         AppID.sajdah, AppID.tally, AppID.nightcap,
       ]
     )
