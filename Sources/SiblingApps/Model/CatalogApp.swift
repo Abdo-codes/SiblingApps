@@ -2,7 +2,7 @@ import Foundation
 
 /// One app in the catalog.
 public struct CatalogApp: Sendable, Hashable, Identifiable, Codable {
-  /// The App Store ID, for example `6766263673`.
+  /// The App Store ID, for example `6821673461`.
   public var id: Int
   public var bundleID: String
   public var name: LocalizedText

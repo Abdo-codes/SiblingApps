@@ -7,14 +7,14 @@ struct SiblingAppsViewModelTests {
   @Test func hidesTheHostApp() {
     let model = Fixtures.viewModel()
     #expect(!model.state.apps.map(\.id).contains(AppID.wifiQR))
-    #expect(model.state.apps.count == 10)
+    #expect(model.state.apps.count == 9)
   }
 
   @Test func groupsAppsByDevice() {
     let model = Fixtures.viewModel()
     #expect(model.state.deviceApps.map(\.id) == [
       AppID.babaAbdo, AppID.honaElqahra, AppID.tateemi, AppID.colorTalk,
-      AppID.capybaraRush, AppID.angryNona, AppID.swingCoach, AppID.tally,
+      AppID.angryNona, AppID.swingCoach, AppID.tally,
     ])
     #expect(model.state.otherDeviceApps.map(\.id) == [AppID.sajdah, AppID.nightcap])
   }
@@ -22,7 +22,7 @@ struct SiblingAppsViewModelTests {
   @Test func featuredAppsPutInstalledAppsLast() {
     let model = Fixtures.viewModel()
     #expect(model.state.featuredApps.map(\.id) == [AppID.babaAbdo, AppID.honaElqahra, AppID.colorTalk])
-    #expect(model.state.folderApps.map(\.id) == [AppID.tateemi, AppID.capybaraRush, AppID.angryNona, AppID.swingCoach])
+    #expect(model.state.folderApps.map(\.id) == [AppID.tateemi, AppID.angryNona, AppID.swingCoach, AppID.sajdah])
   }
 
   @Test func featuredAppsUseInstalledAppsWhenNoOthersAreLeft() {
@@ -35,7 +35,7 @@ struct SiblingAppsViewModelTests {
     let app = { (id: Int) in try #require(model.state.apps.first { $0.id == id }) }
     #expect(model.state.action(for: try app(AppID.babaAbdo)) == .get)
     #expect(model.state.action(for: try app(AppID.honaElqahra)) == .get)
-    #expect(model.state.action(for: try app(AppID.capybaraRush)) == .get)
+    #expect(model.state.action(for: try app(AppID.angryNona)) == .get)
     #expect(model.state.action(for: try app(AppID.tally)) == .get)
     #expect(model.state.action(for: try app(AppID.tateemi)) == .open)
     #expect(model.state.action(for: try app(AppID.sajdah)) == .view)
@@ -51,7 +51,7 @@ struct SiblingAppsViewModelTests {
       }
     }
     #expect(cacheReads.value == 0)
-    #expect(model.state.apps.count == 10)
+    #expect(model.state.apps.count == 9)
   }
 
   @Test func usesTheCacheWithARemoteCatalog() {
@@ -80,7 +80,7 @@ struct SiblingAppsViewModelTests {
       $0.catalogClient.fetch = { _ in throw URLError(.notConnectedToInternet) }
     }
     await model.send(.refresh)
-    #expect(model.state.apps.count == 10)
+    #expect(model.state.apps.count == 9)
   }
 
   @Test func refreshWithoutARemoteCatalogOnlyChecksInstalledApps() async {
@@ -134,7 +134,7 @@ struct SiblingAppsViewModelTests {
     #expect(model.state.apps.map(\.id) == [
       AppID.swingCoach, AppID.colorTalk,
       AppID.babaAbdo, AppID.honaElqahra, AppID.tateemi,
-      AppID.capybaraRush, AppID.angryNona,
+      AppID.angryNona,
       AppID.sajdah, AppID.tally, AppID.nightcap,
     ])
     #expect(model.state.featuredApps.map(\.id) == [AppID.swingCoach, AppID.colorTalk, AppID.babaAbdo])
@@ -154,7 +154,7 @@ struct SiblingAppsViewModelTests {
     #expect(model.state.apps.map(\.id) == [
       AppID.colorTalk, AppID.angryNona,
       AppID.babaAbdo, AppID.honaElqahra, AppID.tateemi,
-      AppID.capybaraRush, AppID.swingCoach,
+      AppID.swingCoach,
       AppID.sajdah, AppID.tally, AppID.nightcap,
     ])
   }
@@ -164,7 +164,7 @@ struct SiblingAppsViewModelTests {
       $0.prioritizedBundleIDs = [Fixtures.hostBundleID, "com.eaita.KidColor"]
     }
     #expect(!model.state.apps.map(\.id).contains(AppID.wifiQR))
-    #expect(model.state.apps.count == 10)
+    #expect(model.state.apps.count == 9)
     #expect(model.state.apps.first?.id == AppID.colorTalk)
   }
 
@@ -178,7 +178,7 @@ struct SiblingAppsViewModelTests {
     }
     #expect(model.state.deviceApps.map(\.id) == [
       AppID.swingCoach, AppID.babaAbdo, AppID.honaElqahra, AppID.tateemi,
-      AppID.colorTalk, AppID.capybaraRush, AppID.angryNona, AppID.tally,
+      AppID.colorTalk, AppID.angryNona, AppID.tally,
     ])
     #expect(model.state.featuredApps.map(\.id) == [AppID.swingCoach, AppID.babaAbdo, AppID.honaElqahra])
     #expect(model.state.otherDeviceApps.map(\.id) == [AppID.nightcap, AppID.sajdah])
