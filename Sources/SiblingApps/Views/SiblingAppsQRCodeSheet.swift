@@ -25,7 +25,7 @@ struct SiblingAppsQRCodeSheet: View {
           .font(.title2.bold())
           .foregroundStyle(.primary)
           .multilineTextAlignment(.center)
-        Text(app.subtitle.resolved(for: locale))
+        Text(app.subtitle.resolved(for: locale, catalogBundle: configuration.iconBundle))
           .font(.callout)
           .foregroundStyle(.secondary)
           .multilineTextAlignment(.center)

@@ -158,7 +158,7 @@ private struct TVAppCardLabel: View {
           .font(.headline)
           .foregroundStyle(.primary)
           .lineLimit(1)
-        Text(app.subtitle.resolved(for: locale))
+        Text(app.subtitle.resolved(for: locale, catalogBundle: iconBundle))
           .font(.callout)
           .foregroundStyle(.secondary)
           .lineLimit(2)
@@ -171,7 +171,7 @@ private struct TVAppCardLabel: View {
           .foregroundStyle(.secondary)
           .lineLimit(1)
         } else {
-          Text(app.category.resolved(for: locale))
+          Text(app.category.resolved(for: locale, catalogBundle: iconBundle))
             .font(.footnote)
             .foregroundStyle(.secondary)
             .lineLimit(1)

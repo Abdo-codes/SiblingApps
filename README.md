@@ -21,7 +21,7 @@
   <img src="Tests/SiblingAppsTests/__Snapshots__/SnapshotTests/settingsSection-_.dark.png" alt="The Settings section in dark mode" width="260">
 </p>
 
-You make more than one app. Each app can help people find the others. This package adds a small "More apps by us" section to Settings, a full list of your apps, and the App Store sheet. It works on iPhone, iPad, and Apple TV, in English, Arabic (RTL), German, Spanish, French, and Dutch, and in light and dark mode.
+You make more than one app. Each app can help people find the others. This package adds a small "More apps by us" section to Settings, a full list of your apps, and the App Store sheet. It works on iPhone, iPad, and Apple TV in light and dark mode. Package controls support all 50 App Store localizations plus Persian.
 
 - **Settings section:** your featured apps and a "See All Apps" row.
 - **All Apps screen:** a list on iPhone, a grid of cards on iPad, and a focus-driven grid on Apple TV (with scannable App Store QR codes for iPhone, iPad, and Mac apps).
@@ -118,6 +118,16 @@ Give each app a `urlScheme` in the catalog, and add the schemes to the `Info.pli
 ```
 
 If a scheme is not in this list, the app shows "Get".
+
+## Catalog translations
+
+Use language, script, or regional keys such as `fr`, `zh-Hant`, or `pt-BR` in the JSON file. The views prefer translations in that file. For subtitles and categories you can also put a `SiblingAppsCatalog.xcstrings` table in the icon bundle. The table uses the exact English text as its key, so changes in a remote feed never pick up an old translation. New text without a translation appears in English. App names stay as supplied by the catalog.
+
+<p align="center">
+  <img src=".github/localization/ja.png" alt="The app list in Japanese" width="240">
+  &nbsp;
+  <img src=".github/localization/ur.png" alt="The app list in Urdu with right-to-left controls" width="240">
+</p>
 
 ## Remote catalog
 

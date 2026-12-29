@@ -17,11 +17,30 @@ public struct LocalizedText: Sendable, Hashable, Codable {
     try container.encode(values)
   }
 
-  /// Returns the value for the language of `locale`. If there is none, returns English, then any value.
+  /// Use an explicit catalog translation when available, then English, then a stable fallback.
   public func resolved(for locale: Locale) -> String {
-    if let code = locale.language.languageCode?.identifier, let value = values[code] {
-      return value
+    resolved(for: locale, catalogBundle: nil)
+  }
+
+  /// The app list and the remote feed can share translations without caching stale text.
+  /// Only the exact English source string can match an entry in the dedicated table.
+  func resolved(for locale: Locale, catalogBundle: Bundle?) -> String {
+    let language = locale.language
+    if let code = language.languageCode?.identifier {
+      let script = language.script?.identifier
+      let region = language.region?.identifier
+      if let script, let region, let value = values["\(code)-\(script)-\(region)"] { return value }
+      if let region, let value = values["\(code)-\(region)"] { return value }
+      if let script, let value = values["\(code)-\(script)"] { return value }
+      if code != "en", let value = values[code] { return value }
     }
-    return values["en"] ?? values.values.sorted().first ?? ""
+    guard let source = values["en"] else { return values.values.sorted().first ?? "" }
+    guard let catalogBundle, !source.isEmpty else { return source }
+    return String(localized: LocalizedStringResource(
+      String.LocalizationValue(source),
+      table: "SiblingAppsCatalog",
+      locale: locale,
+      bundle: .atURL(catalogBundle.bundleURL)
+    ))
   }
 }

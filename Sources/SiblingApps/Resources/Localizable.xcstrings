@@ -11,13 +11,61 @@
             "value": "تحميل"
           }
         },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "নিন"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obtén"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Získat"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hent"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
             "value": "Laden"
           }
         },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Λήψη"
+          }
+        },
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Get"
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Get"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Get"
+          }
+        },
+        "en-GB": {
           "stringUnit": {
             "state": "translated",
             "value": "Get"
@@ -29,10 +77,22 @@
             "value": "Obtener"
           }
         },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obtener"
+          }
+        },
         "fa": {
           "stringUnit": {
             "state": "translated",
             "value": "دریافت"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hae"
           }
         },
         "fr": {
@@ -41,10 +101,112 @@
             "value": "Obtenir"
           }
         },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obtenir"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "મેળવો"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "קבלה"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "पाएँ"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preuzmi"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Letöltés"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dapatkan"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ottieni"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "入手"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ಪಡೆಯಿರಿ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "받기"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "നേടുക"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "मिळवा"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dapatkan"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hent"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
             "value": "Download"
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ପାଆନ୍ତୁ"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ਲਵੋ"
           }
         },
         "pl": {
@@ -53,16 +215,100 @@
             "value": "Pobierz"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obter"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obter"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obține"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "Загрузить"
           }
         },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Získať"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pridobi"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hämta"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பெறு"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "పొందండి"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "รับ"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
             "value": "İndir"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Отримати"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حاصل کریں"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nhận"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "获取"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取得"
           }
         }
       }
@@ -77,13 +323,61 @@
             "value": "فتح"
           }
         },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "খুলুন"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obre"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otevřít"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Åbn"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
             "value": "Öffnen"
           }
         },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Άνοιγμα"
+          }
+        },
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open"
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open"
+          }
+        },
+        "en-GB": {
           "stringUnit": {
             "state": "translated",
             "value": "Open"
@@ -95,10 +389,22 @@
             "value": "Abrir"
           }
         },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir"
+          }
+        },
         "fa": {
           "stringUnit": {
             "state": "translated",
             "value": "باز کردن"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avaa"
           }
         },
         "fr": {
@@ -107,10 +413,112 @@
             "value": "Ouvrir"
           }
         },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrir"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ખોલો"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "פתיחה"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "खोलें"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otvori"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Megnyitás"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buka"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apri"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開く"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ತೆರೆಯಿರಿ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "열기"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "തുറക്കുക"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "उघडा"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buka"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Åpne"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
             "value": "Open"
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ଖୋଲନ୍ତୁ"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ਖੋਲ੍ਹੋ"
           }
         },
         "pl": {
@@ -119,16 +527,100 @@
             "value": "Otwórz"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deschide"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "Открыть"
           }
         },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otvoriť"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odpri"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Öppna"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "திற"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "తెరవండి"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เปิด"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
             "value": "Aç"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Відкрити"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کھولیں"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mở"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打開"
           }
         }
       }
@@ -143,13 +635,61 @@
             "value": "عرض"
           }
         },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "দেখুন"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostra"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zobrazit"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vis"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
             "value": "Ansehen"
           }
         },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Προβολή"
+          }
+        },
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View"
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View"
+          }
+        },
+        "en-GB": {
           "stringUnit": {
             "state": "translated",
             "value": "View"
@@ -161,10 +701,22 @@
             "value": "Ver"
           }
         },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ver"
+          }
+        },
         "fa": {
           "stringUnit": {
             "state": "translated",
             "value": "مشاهده"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Näytä"
           }
         },
         "fr": {
@@ -173,10 +725,112 @@
             "value": "Voir"
           }
         },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voir"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "જુઓ"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "הצגה"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "देखें"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prikaži"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mutatás"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lihat"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vedi"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "表示"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ನೋಡಿ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "보기"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "കാണുക"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "पहा"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lihat"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vis"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
             "value": "Bekijk"
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ଦେଖନ୍ତୁ"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ਦੇਖੋ"
           }
         },
         "pl": {
@@ -185,16 +839,100 @@
             "value": "Zobacz"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ver"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ver"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vezi"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "Посмотреть"
           }
         },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zobraziť"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prikaži"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visa"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "காண்க"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "చూడండి"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ดู"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
             "value": "Görüntüle"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Переглянути"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دیکھیں"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xem"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "查看"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "查看"
           }
         }
       }
@@ -208,13 +946,61 @@
             "value": "تم"
           }
         },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "সম্পন্ন"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fet"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hotovo"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Færdig"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
             "value": "Fertig"
           }
         },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Τέλος"
+          }
+        },
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done"
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done"
+          }
+        },
+        "en-GB": {
           "stringUnit": {
             "state": "translated",
             "value": "Done"
@@ -226,10 +1012,22 @@
             "value": "Listo"
           }
         },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Listo"
+          }
+        },
         "fa": {
           "stringUnit": {
             "state": "translated",
             "value": "تمام"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valmis"
           }
         },
         "fr": {
@@ -238,10 +1036,112 @@
             "value": "OK"
           }
         },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "પૂર્ણ"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "סיום"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "हो गया"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gotovo"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kész"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selesai"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fine"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "完了"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ಮುಗಿದಿದೆ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "완료"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "പൂർത്തിയായി"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "झाले"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selesai"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ferdig"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
             "value": "Gereed"
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ସରିଲା"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ਹੋ ਗਿਆ"
           }
         },
         "pl": {
@@ -250,16 +1150,100 @@
             "value": "Gotowe"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gata"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "Готово"
           }
         },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hotovo"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Končano"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klar"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "முடிந்தது"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "పూర్తయింది"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เสร็จสิ้น"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
             "value": "Bitti"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Готово"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ہو گیا"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xong"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "完成"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "完成"
           }
         }
       }
@@ -274,13 +1258,61 @@
             "value": "لأجهزة Apple TV"
           }
         },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple TV-র জন্য"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Per a Apple TV"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro Apple TV"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Til Apple TV"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
             "value": "Für Apple TV"
           }
         },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Για Apple TV"
+          }
+        },
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "For Apple TV"
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "For Apple TV"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "For Apple TV"
+          }
+        },
+        "en-GB": {
           "stringUnit": {
             "state": "translated",
             "value": "For Apple TV"
@@ -292,10 +1324,22 @@
             "value": "Para Apple TV"
           }
         },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para Apple TV"
+          }
+        },
         "fa": {
           "stringUnit": {
             "state": "translated",
             "value": "برای اپل تی‌وی"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple TV"
           }
         },
         "fr": {
@@ -304,10 +1348,112 @@
             "value": "Pour Apple TV"
           }
         },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pour Apple TV"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple TV માટે"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "עבור Apple TV"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple TV के लिए"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Za Apple TV"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple TV"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Untuk Apple TV"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Per Apple TV"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple TV向け"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple TV ಗಾಗಿ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple TV용"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple TV-ന്"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple TV साठी"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Untuk Apple TV"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "For Apple TV"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
             "value": "Voor Apple TV"
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple TV ପାଇଁ"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple TV ਲਈ"
           }
         },
         "pl": {
@@ -316,16 +1462,100 @@
             "value": "Na Apple TV"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para Apple TV"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para Apple TV"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pentru Apple TV"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "Для Apple TV"
           }
         },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pre Apple TV"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Za Apple TV"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "För Apple TV"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple TV சாதனத்திற்கு"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple TV కోసం"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "สำหรับ Apple TV"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
             "value": "Apple TV için"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Для Apple TV"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple TV کے لیے"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dành cho Apple TV"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "适用于 Apple TV"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "適用於 Apple TV"
           }
         }
       }
@@ -340,13 +1570,61 @@
             "value": "لأجهزة iPhone و iPad و Mac"
           }
         },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone, iPad ও Mac-এর জন্য"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Per a iPhone, iPad i Mac"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro iPhone, iPad a Mac"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Til iPhone, iPad og Mac"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
             "value": "Für iPhone, iPad & Mac"
           }
         },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Για iPhone, iPad και Mac"
+          }
+        },
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "For iPhone, iPad & Mac"
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "For iPhone, iPad & Mac"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "For iPhone, iPad & Mac"
+          }
+        },
+        "en-GB": {
           "stringUnit": {
             "state": "translated",
             "value": "For iPhone, iPad & Mac"
@@ -358,10 +1636,22 @@
             "value": "Para iPhone, iPad y Mac"
           }
         },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para iPhone, iPad y Mac"
+          }
+        },
         "fa": {
           "stringUnit": {
             "state": "translated",
             "value": "برای آیفون، آیپد و مک"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone, iPad ja Mac"
           }
         },
         "fr": {
@@ -370,10 +1660,112 @@
             "value": "Pour iPhone, iPad et Mac"
           }
         },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pour iPhone, iPad et Mac"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone, iPad અને Mac માટે"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "עבור iPhone, iPad ו־Mac"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone, iPad और Mac के लिए"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Za iPhone, iPad i Mac"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone, iPad és Mac"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Untuk iPhone, iPad dan Mac"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Per iPhone, iPad e Mac"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone、iPadとMac向け"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone, iPad ಮತ್ತು Mac ಗಾಗಿ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone, iPad 및 Mac용"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone, iPad, Mac എന്നിവയ്ക്ക്"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone, iPad आणि Mac साठी"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Untuk iPhone, iPad dan Mac"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "For iPhone, iPad og Mac"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
             "value": "Voor iPhone, iPad en Mac"
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone, iPad ଏବଂ Mac ପାଇଁ"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone, iPad ਅਤੇ Mac ਲਈ"
           }
         },
         "pl": {
@@ -382,16 +1774,100 @@
             "value": "Na iPhone’a, iPada i Maca"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para iPhone, iPad e Mac"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para iPhone, iPad e Mac"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pentru iPhone, iPad și Mac"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "Для iPhone, iPad и Mac"
           }
         },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pre iPhone, iPad a Mac"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Za iPhone, iPad in Mac"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "För iPhone, iPad och Mac"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone, iPad மற்றும் Mac சாதனங்களுக்கு"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone, iPad మరియు Mac కోసం"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "สำหรับ iPhone, iPad และ Mac"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
             "value": "iPhone, iPad ve Mac için"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Для iPhone, iPad і Mac"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone، iPad اور Mac کے لیے"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dành cho iPhone, iPad và Mac"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "适用于 iPhone、iPad 和 Mac"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "適用於 iPhone、iPad 和 Mac"
           }
         }
       }
@@ -406,13 +1882,61 @@
             "value": "لأجهزة Mac"
           }
         },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac-এর জন্য"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Per a Mac"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro Mac"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Til Mac"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
             "value": "Für Mac"
           }
         },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Για Mac"
+          }
+        },
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "For Mac"
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "For Mac"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "For Mac"
+          }
+        },
+        "en-GB": {
           "stringUnit": {
             "state": "translated",
             "value": "For Mac"
@@ -424,10 +1948,22 @@
             "value": "Para Mac"
           }
         },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para Mac"
+          }
+        },
         "fa": {
           "stringUnit": {
             "state": "translated",
             "value": "برای مک"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac"
           }
         },
         "fr": {
@@ -436,10 +1972,112 @@
             "value": "Pour Mac"
           }
         },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pour Mac"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac માટે"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "עבור Mac"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac के लिए"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Za Mac"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Untuk Mac"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Per Mac"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac向け"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac ಗಾಗಿ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac용"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac-ന്"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac साठी"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Untuk Mac"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "For Mac"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
             "value": "Voor Mac"
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac ପାଇଁ"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac ਲਈ"
           }
         },
         "pl": {
@@ -448,16 +2086,100 @@
             "value": "Na Maca"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para Mac"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para Mac"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pentru Mac"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "Для Mac"
           }
         },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pre Mac"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Za Mac"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "För Mac"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac சாதனத்திற்கு"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac కోసం"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "สำหรับ Mac"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
             "value": "Mac için"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Для Mac"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac کے لیے"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dành cho Mac"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "适用于 Mac"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "適用於 Mac"
           }
         }
       }
@@ -472,13 +2194,61 @@
             "value": "لأجهزة Apple TV و Mac"
           }
         },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple TV ও Mac-এর জন্য"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Per a Apple TV i Mac"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro Apple TV a Mac"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Til Apple TV og Mac"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
             "value": "Für Apple TV & Mac"
           }
         },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Για Apple TV και Mac"
+          }
+        },
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "For Apple TV & Mac"
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "For Apple TV & Mac"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "For Apple TV & Mac"
+          }
+        },
+        "en-GB": {
           "stringUnit": {
             "state": "translated",
             "value": "For Apple TV & Mac"
@@ -490,10 +2260,22 @@
             "value": "Para Apple TV y Mac"
           }
         },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para Apple TV y Mac"
+          }
+        },
         "fa": {
           "stringUnit": {
             "state": "translated",
             "value": "برای اپل تی‌وی و مک"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple TV ja Mac"
           }
         },
         "fr": {
@@ -502,10 +2284,112 @@
             "value": "Pour Apple TV et Mac"
           }
         },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pour Apple TV et Mac"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple TV અને Mac માટે"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "עבור Apple TV ו־Mac"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple TV और Mac के लिए"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Za Apple TV i Mac"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple TV és Mac"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Untuk Apple TV dan Mac"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Per Apple TV e Mac"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple TVとMac向け"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple TV ಮತ್ತು Mac ಗಾಗಿ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple TV 및 Mac용"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple TV, Mac എന്നിവയ്ക്ക്"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple TV आणि Mac साठी"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Untuk Apple TV dan Mac"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "For Apple TV og Mac"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
             "value": "Voor Apple TV en Mac"
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple TV ଏବଂ Mac ପାଇଁ"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple TV ਅਤੇ Mac ਲਈ"
           }
         },
         "pl": {
@@ -514,16 +2398,100 @@
             "value": "Na Apple TV i Maca"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para Apple TV e Mac"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para Apple TV e Mac"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pentru Apple TV și Mac"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "Для Apple TV и Mac"
           }
         },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pre Apple TV a Mac"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Za Apple TV in Mac"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "För Apple TV och Mac"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple TV மற்றும் Mac சாதனங்களுக்கு"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple TV మరియు Mac కోసం"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "สำหรับ Apple TV และ Mac"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
             "value": "Apple TV ve Mac için"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Для Apple TV і Mac"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple TV اور Mac کے لیے"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dành cho Apple TV và Mac"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "适用于 Apple TV 和 Mac"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "適用於 Apple TV 和 Mac"
           }
         }
       }
@@ -538,13 +2506,61 @@
             "value": "لأجهزة iPhone و iPad"
           }
         },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone ও iPad-এর জন্য"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Per a iPhone i iPad"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro iPhone a iPad"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Til iPhone og iPad"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
             "value": "Für iPhone & iPad"
           }
         },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Για iPhone και iPad"
+          }
+        },
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "For iPhone & iPad"
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "For iPhone & iPad"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "For iPhone & iPad"
+          }
+        },
+        "en-GB": {
           "stringUnit": {
             "state": "translated",
             "value": "For iPhone & iPad"
@@ -556,10 +2572,22 @@
             "value": "Para iPhone y iPad"
           }
         },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para iPhone y iPad"
+          }
+        },
         "fa": {
           "stringUnit": {
             "state": "translated",
             "value": "برای آیفون و آیپد"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone ja iPad"
           }
         },
         "fr": {
@@ -568,10 +2596,112 @@
             "value": "Pour iPhone et iPad"
           }
         },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pour iPhone et iPad"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone અને iPad માટે"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "עבור iPhone ו־iPad"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone और iPad के लिए"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Za iPhone i iPad"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone és iPad"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Untuk iPhone dan iPad"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Per iPhone e iPad"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhoneとiPad向け"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone ಮತ್ತು iPad ಗಾಗಿ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone 및 iPad용"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone, iPad എന്നിവയ്ക്ക്"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone आणि iPad साठी"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Untuk iPhone dan iPad"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "For iPhone og iPad"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
             "value": "Voor iPhone en iPad"
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone ଏବଂ iPad ପାଇଁ"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone ਅਤੇ iPad ਲਈ"
           }
         },
         "pl": {
@@ -580,16 +2710,100 @@
             "value": "Na iPhone’a i iPada"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para iPhone e iPad"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para iPhone e iPad"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pentru iPhone și iPad"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "Для iPhone и iPad"
           }
         },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pre iPhone a iPad"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Za iPhone in iPad"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "För iPhone och iPad"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone மற்றும் iPad சாதனங்களுக்கு"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone మరియు iPad కోసం"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "สำหรับ iPhone และ iPad"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
             "value": "iPhone ve iPad için"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Для iPhone і iPad"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone اور iPad کے لیے"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dành cho iPhone và iPad"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "适用于 iPhone 和 iPad"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "適用於 iPhone 和 iPad"
           }
         }
       }
@@ -604,13 +2818,61 @@
             "value": "امسح الرمز باستخدام iPhone أو iPad لعرضه على App Store"
           }
         },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App Store-এ দেখতে iPhone বা iPad দিয়ে স্ক্যান করুন"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escaneja el codi amb l’iPhone o l’iPad per veure l’app a l’App Store"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Naskenujte kód iPhonem nebo iPadem a otevřete stránku v App Storu"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scan med din iPhone eller iPad for at se appen i App Store"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
             "value": "Mit iPhone oder iPad scannen, um die App im App Store anzusehen"
           }
         },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Σαρώστε με το iPhone ή το iPad για να δείτε την εφαρμογή στο App Store"
+          }
+        },
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scan with your iPhone or iPad to view on the App Store"
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scan with your iPhone or iPad to view on the App Store"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scan with your iPhone or iPad to view on the App Store"
+          }
+        },
+        "en-GB": {
           "stringUnit": {
             "state": "translated",
             "value": "Scan with your iPhone or iPad to view on the App Store"
@@ -622,10 +2884,22 @@
             "value": "Escanéalo con tu iPhone o iPad para verlo en el App Store"
           }
         },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escanea el código con tu iPhone o iPad para ver la app en App Store"
+          }
+        },
         "fa": {
           "stringUnit": {
             "state": "translated",
             "value": "برای مشاهده در اپ استور، با آیفون یا آیپد اسکن کنید"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Katso apin tiedot App Storessa skannaamalla koodi iPhonella tai iPadilla"
           }
         },
         "fr": {
@@ -634,10 +2908,112 @@
             "value": "Scannez avec votre iPhone ou iPad pour voir sur l’App Store"
           }
         },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Balayez le code avec votre iPhone ou iPad pour voir l’app dans l’App Store"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App Store પર જોવા માટે તમારા iPhone કે iPad વડે સ્કૅન કરો"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "כדי לראות ב־App Store, סרקו את הקוד באמצעות iPhone או iPad"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App Store पर देखने के लिए अपने iPhone या iPad से स्कैन करें"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skenirajte iPhoneom ili iPadom za prikaz u App Storeu"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Az App Store oldalának megnyitásához olvasd be a kódot iPhone-nal vagy iPaddel"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pindai dengan iPhone atau iPad untuk melihat di App Store"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scansiona il codice con iPhone o iPad per vedere l’app sull’App Store"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhoneまたはiPadでスキャンしてApp Storeで表示"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App Store ನಲ್ಲಿ ನೋಡಲು ನಿಮ್ಮ iPhone ಅಥವಾ iPad ನಿಂದ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone 또는 iPad로 스캔하여 App Store에서 보기"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App Store-ൽ കാണാൻ iPhone അല്ലെങ്കിൽ iPad ഉപയോഗിച്ച് സ്കാൻ ചെയ്യുക"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App Store वर पाहण्यासाठी तुमच्या iPhone किंवा iPad ने स्कॅन करा"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Imbas dengan iPhone atau iPad anda untuk melihatnya di App Store"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skann med iPhone eller iPad for å se appen i App Store"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
             "value": "Scan met je iPhone of iPad om in de App Store te bekijken"
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App Storeରେ ଦେଖିବାକୁ iPhone କିମ୍ବା iPadରେ ସ୍କାନ୍ କରନ୍ତୁ"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App Store ’ਤੇ ਦੇਖਣ ਲਈ ਆਪਣੇ iPhone ਜਾਂ iPad ਨਾਲ ਸਕੈਨ ਕਰੋ"
           }
         },
         "pl": {
@@ -646,16 +3022,100 @@
             "value": "Zeskanuj iPhone’em lub iPadem, aby otworzyć w App Store"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escaneie com o iPhone ou iPad para ver na App Store"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leia o código com o iPhone ou iPad para ver na App Store"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scanează cu un iPhone sau iPad pentru a vedea aplicația în App Store"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "Отсканируйте код на iPhone или iPad, чтобы открыть страницу в App Store"
           }
         },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Naskenujte kód iPhonom alebo iPadom a zobrazte apku v App Store"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Za ogled v trgovini App Store optično preberite kodo z iPhonom ali iPadom"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skanna med iPhone eller iPad för att se appen i App Store"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App Store இல் பார்க்க உங்கள் iPhone அல்லது iPad மூலம் ஸ்கேன் செய்யவும்"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App Storeలో చూడటానికి మీ iPhone లేదా iPadతో స్కాన్ చేయండి"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "สแกนด้วย iPhone หรือ iPad เพื่อดูใน App Store"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
             "value": "App Store’da görmek için iPhone veya iPad’inle tara"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Відскануйте код за допомогою iPhone або iPad, щоб переглянути в App Store"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App Store پر دیکھنے کے لیے اپنے iPhone یا iPad سے اسکین کریں"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quét bằng iPhone hoặc iPad để xem trên App Store"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用 iPhone 或 iPad 扫码，在 App Store 中查看"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用 iPhone 或 iPad 掃描條碼，在 App Store 中查看"
           }
         }
       }
@@ -670,13 +3130,61 @@
             "value": "من صُنع الفريق الصغير نفسه. جميعها مجانية للتجربة."
           }
         },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "একই ছোট দল তৈরি করেছে। সব কটি বিনা খরচে ব্যবহার করে দেখতে পারেন।"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Del mateix petit equip. Pots provar-les totes de franc."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Od stejného malého týmu. Všechny si můžete vyzkoušet zdarma."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fra det samme lille team. Prøv dem alle gratis."
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
             "value": "Vom selben kleinen Team entwickelt. Alle kostenlos testbar."
           }
         },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Από την ίδια μικρή ομάδα. Δοκιμάστε τις όλες δωρεάν."
+          }
+        },
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Made by the same small team. All free to try."
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Made by the same small team. All free to try."
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Made by the same small team. All free to try."
+          }
+        },
+        "en-GB": {
           "stringUnit": {
             "state": "translated",
             "value": "Made by the same small team. All free to try."
@@ -688,10 +3196,22 @@
             "value": "Creadas por el mismo equipo pequeño. Todas gratis para probar."
           }
         },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Del mismo equipo pequeño. Puedes probarlas todas gratis."
+          }
+        },
         "fa": {
           "stringUnit": {
             "state": "translated",
             "value": "ساختهٔ همان تیم کوچک. امتحان کردن همهٔ برنامه‌ها رایگان است."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Samalta pieneltä tiimiltä. Voit kokeilla kaikkia maksutta."
           }
         },
         "fr": {
@@ -700,10 +3220,112 @@
             "value": "Créées par la même petite équipe. Toutes à essayer gratuitement."
           }
         },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Créées par la même petite équipe. Essayez-les toutes gratuitement."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "એ જ નાની ટીમે બનાવેલી ઍપ. બધી મફતમાં અજમાવી જુઓ."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "מאותו צוות קטן. אפשר לנסות את כולן בחינם."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "उसी छोटी टीम ने बनाए हैं। सभी मुफ़्त में आज़माएँ।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Izradio ih je isti mali tim. Sve možete isprobati besplatno."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ugyanaz a kis csapat készítette őket. Mindegyiket ingyen kipróbálhatod."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dibuat oleh tim kecil yang sama. Semua bisa dicoba gratis."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dallo stesso piccolo team. Puoi provarle tutte gratis."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "同じ小さなチームが開発しました。すべて無料でお試しいただけます。"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ಅದೇ ಸಣ್ಣ ತಂಡದ ಆ್ಯಪ್‌ಗಳು. ಎಲ್ಲವನ್ನೂ ಉಚಿತವಾಗಿ ಪ್ರಯತ್ನಿಸಿ."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "같은 소규모 팀이 만들었습니다. 모두 무료로 체험해 보세요."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "അതേ ചെറിയ ടീം തയ്യാറാക്കിയവ. എല്ലാം സൗജന്യമായി പരീക്ഷിക്കാം."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "त्याच छोट्या टीमने बनवली आहेत. सर्व ॲप्स मोफत वापरून पहा."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Daripada pasukan kecil yang sama. Cuba semuanya secara percuma."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laget av det samme lille teamet. Prøv alle gratis."
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
             "value": "Gemaakt door hetzelfde kleine team. Allemaal gratis te proberen."
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ସେହି ଛୋଟ ଦଳ ତିଆରି କରିଛି। ସବୁ ଆପ୍ ମାଗଣାରେ ଚେଷ୍ଟା କରି ଦେଖନ୍ତୁ।"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ਉਸੇ ਛੋਟੀ ਟੀਮ ਨੇ ਬਣਾਈਆਂ ਹਨ। ਸਾਰੀਆਂ ਮੁਫ਼ਤ ਅਜ਼ਮਾ ਕੇ ਦੇਖੋ।"
           }
         },
         "pl": {
@@ -712,16 +3334,100 @@
             "value": "Od tego samego małego zespołu. Wszystkie aplikacje możesz wypróbować bezpłatnie."
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Da mesma equipe pequena. Experimente todos de graça."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Da mesma pequena equipa. Experimente todas gratuitamente."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Create de aceeași echipă mică. Le poți încerca pe toate gratuit."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "От той же небольшой команды. Все приложения можно попробовать бесплатно."
           }
         },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Od rovnakého malého tímu. Všetky si môžete vyskúšať zadarmo."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Razvila jih je ista majhna ekipa. Vse lahko preizkusite brezplačno."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Från samma lilla team. Prova alla gratis."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "அதே சிறிய குழுவின் படைப்புகள். அனைத்தையும் இலவசமாக முயன்று பாருங்கள்."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "అదే చిన్న బృందం రూపొందించినవి. అన్నింటినీ ఉచితంగా ప్రయత్నించండి."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "สร้างโดยทีมเล็ก ๆ ทีมเดียวกัน ลองใช้ได้ฟรีทุกแอป"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
             "value": "Aynı küçük ekibin ürünü. Tümünü ücretsiz deneyebilirsin."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Від тієї ж невеликої команди. Спробуйте всі безкоштовно."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اسی چھوٹی سی ٹیم کی پیشکش۔ سب کو مفت آزما سکتے ہیں۔"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cùng một nhóm nhỏ phát triển. Dùng thử miễn phí tất cả ứng dụng."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "由同一个小团队开发，均可免费试用。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "來自同一個小團隊，全部都能免費試用。"
           }
         }
       }
@@ -736,13 +3442,61 @@
             "value": "المزيد من تطبيقاتنا"
           }
         },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "আমাদের আরও অ্যাপ"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Altres apps nostres"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Naše další aplikace"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Flere apps fra os"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
             "value": "Weitere Apps von uns"
           }
         },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Άλλες εφαρμογές μας"
+          }
+        },
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "More apps by us"
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "More apps by us"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "More apps by us"
+          }
+        },
+        "en-GB": {
           "stringUnit": {
             "state": "translated",
             "value": "More apps by us"
@@ -754,10 +3508,22 @@
             "value": "Más apps nuestras"
           }
         },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otras apps nuestras"
+          }
+        },
         "fa": {
           "stringUnit": {
             "state": "translated",
             "value": "برنامه‌های دیگر ما"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Muita appejamme"
           }
         },
         "fr": {
@@ -766,10 +3532,112 @@
             "value": "Nos autres apps"
           }
         },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nos autres apps"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "અમારી વધુ ઍપ"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "יישומים נוספים שלנו"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "हमारे और ऐप्स"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Naše druge aplikacije"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "További appjaink"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplikasi kami lainnya"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Altre nostre app"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "私たちのほかのアプリ"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ನಮ್ಮ ಇತರ ಆ್ಯಪ್‌ಗಳು"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "저희가 만든 다른 앱"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ഞങ്ങളുടെ മറ്റ് ആപ്പുകൾ"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "आमची इतर ॲप्स"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplikasi kami yang lain"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Flere apper fra oss"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
             "value": "Meer apps van ons"
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ଆମର ଅନ୍ୟ ଆପ୍"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ਸਾਡੀਆਂ ਹੋਰ ਐਪਾਂ"
           }
         },
         "pl": {
@@ -778,16 +3646,100 @@
             "value": "Inne nasze aplikacje"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mais apps da nossa equipe"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mais apps da nossa equipa"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alte aplicații de la noi"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "Другие наши приложения"
           }
         },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Naše ďalšie apky"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Naše druge aplikacije"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fler appar från oss"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "எங்களின் பிற செயலிகள்"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "మా ఇతర యాప్‌లు"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "แอปอื่น ๆ ของเรา"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
             "value": "Diğer uygulamalarımız"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Інші наші програми"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ہماری مزید ایپس"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ứng dụng khác của chúng tôi"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "我们的其他 App"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "我們的其他 App"
           }
         }
       }
@@ -802,13 +3754,61 @@
             "value": "عرض كل التطبيقات"
           }
         },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "সব অ্যাপ দেখুন"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostra totes les apps"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zobrazit všechny aplikace"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se alle apps"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
             "value": "Alle Apps ansehen"
           }
         },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Προβολή όλων των εφαρμογών"
+          }
+        },
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "See All Apps"
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "See All Apps"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "See All Apps"
+          }
+        },
+        "en-GB": {
           "stringUnit": {
             "state": "translated",
             "value": "See All Apps"
@@ -820,10 +3820,22 @@
             "value": "Ver todas las apps"
           }
         },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ver todas las apps"
+          }
+        },
         "fa": {
           "stringUnit": {
             "state": "translated",
             "value": "مشاهدهٔ همهٔ برنامه‌ها"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Näytä kaikki apit"
           }
         },
         "fr": {
@@ -832,10 +3844,112 @@
             "value": "Voir toutes les apps"
           }
         },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voir toutes les apps"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "બધી ઍપ જુઓ"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "הצגת כל היישומים"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "सभी ऐप्स देखें"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prikaži sve aplikacije"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Összes app megtekintése"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lihat semua aplikasi"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vedi tutte le app"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "すべてのアプリを表示"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ಎಲ್ಲಾ ಆ್ಯಪ್‌ಗಳನ್ನು ನೋಡಿ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "모든 앱 보기"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "എല്ലാ ആപ്പുകളും കാണുക"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "सर्व ॲप्स पहा"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lihat semua aplikasi"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se alle apper"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
             "value": "Bekijk alle apps"
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ସବୁ ଆପ୍ ଦେଖନ୍ତୁ"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ਸਾਰੀਆਂ ਐਪਾਂ ਦੇਖੋ"
           }
         },
         "pl": {
@@ -844,16 +3958,100 @@
             "value": "Zobacz wszystkie aplikacje"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ver todos os apps"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ver todas as apps"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vezi toate aplicațiile"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "Все приложения"
           }
         },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zobraziť všetky apky"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prikaži vse aplikacije"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visa alla appar"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "அனைத்துச் செயலிகளையும் காண்க"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "అన్ని యాప్‌లను చూడండి"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ดูแอปทั้งหมด"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
             "value": "Tüm Uygulamaları Gör"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Переглянути всі програми"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تمام ایپس دیکھیں"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xem tất cả ứng dụng"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "查看所有 App"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "查看所有 App"
           }
         }
       }
@@ -868,13 +4066,61 @@
             "value": "من صُنّاع %@"
           }
         },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@-এর নির্মাতাদের কাছ থেকে"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dels creadors de %@"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Od tvůrců aplikace %@"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fra folkene bag %@"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
             "value": "Von den Machern von %@"
           }
         },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Από τους δημιουργούς του %@"
+          }
+        },
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "From the makers of %@"
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "From the makers of %@"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "From the makers of %@"
+          }
+        },
+        "en-GB": {
           "stringUnit": {
             "state": "translated",
             "value": "From the makers of %@"
@@ -886,10 +4132,22 @@
             "value": "De los creadores de %@"
           }
         },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De los creadores de %@"
+          }
+        },
         "fa": {
           "stringUnit": {
             "state": "translated",
             "value": "از سازندگان %@"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apin %@ tekijöiltä"
           }
         },
         "fr": {
@@ -898,10 +4156,112 @@
             "value": "Par les créateurs de %@"
           }
         },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Par les créateurs de %@"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ના નિર્માતાઓ તરફથી"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "מהיוצרים של %@"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ के निर्माताओं की ओर से"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Od autora aplikacije %@"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A(z) %@ készítőitől"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dari pembuat %@"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dai creatori di %@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@の開発チームより"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ ರಚಿಸಿದ ತಂಡದಿಂದ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 개발팀이 만든 앱"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ തയ്യാറാക്കിയവരിൽ നിന്ന്"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ च्या निर्मात्यांकडून"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Daripada pencipta %@"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fra skaperne av %@"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
             "value": "Van de makers van %@"
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ର ନିର୍ମାତାଙ୍କ ପକ୍ଷରୁ"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ ਦੇ ਨਿਰਮਾਤਾਵਾਂ ਵੱਲੋਂ"
           }
         },
         "pl": {
@@ -910,16 +4270,100 @@
             "value": "Od twórców %@"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dos criadores de %@"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dos criadores de %@"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De la creatorii aplicației %@"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "От создателей %@"
           }
         },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Od tvorcov apky %@"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ustvarjalci aplikacije %@"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Från skaparna av %@"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ உருவாக்கிய குழுவிடமிருந்து"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ రూపొందించిన వారి నుంచి"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "จากผู้สร้าง %@"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
             "value": "%@ yapımcılarından"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Від розробників %@"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ بنانے والی ٹیم کی طرف سے"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Từ nhóm phát triển %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "来自 %@ 的开发团队"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "來自 %@ 的開發團隊"
           }
         }
       }
@@ -934,13 +4378,61 @@
             "value": "المزيد من التطبيقات"
           }
         },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "আরও অ্যাপ"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Més apps"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Další aplikace"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Flere apps"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
             "value": "Weitere Apps"
           }
         },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Περισσότερες εφαρμογές"
+          }
+        },
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "More Apps"
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "More Apps"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "More Apps"
+          }
+        },
+        "en-GB": {
           "stringUnit": {
             "state": "translated",
             "value": "More Apps"
@@ -952,10 +4444,22 @@
             "value": "Más apps"
           }
         },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Más apps"
+          }
+        },
         "fa": {
           "stringUnit": {
             "state": "translated",
             "value": "برنامه‌های بیشتر"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lisää appeja"
           }
         },
         "fr": {
@@ -964,10 +4468,112 @@
             "value": "Autres apps"
           }
         },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autres apps"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "વધુ ઍપ"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "עוד יישומים"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "और ऐप्स"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Više aplikacija"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "További appok"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplikasi lainnya"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Altre app"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "その他のアプリ"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ಇನ್ನಷ್ಟು ಆ್ಯಪ್‌ಗಳು"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "더 많은 앱"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "കൂടുതൽ ആപ്പുകൾ"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "आणखी ॲप्स"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lagi aplikasi"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Flere apper"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
             "value": "Meer apps"
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ଅଧିକ ଆପ୍"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ਹੋਰ ਐਪਾਂ"
           }
         },
         "pl": {
@@ -976,16 +4582,100 @@
             "value": "Więcej aplikacji"
           }
         },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mais apps"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mais apps"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mai multe aplicații"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "Больше приложений"
           }
         },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ďalšie apky"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Več aplikacij"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fler appar"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "மேலும் செயலிகள்"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "మరిన్ని యాప్‌లు"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "แอปเพิ่มเติม"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
             "value": "Daha Fazla Uygulama"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Інші програми"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مزید ایپس"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ứng dụng khác"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "更多 App"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "更多 App"
           }
         }
       }

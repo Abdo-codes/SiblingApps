@@ -60,7 +60,7 @@ struct AppRow: View {
         .foregroundStyle(Color.primary)
         .lineLimit(dynamicTypeSize.isAccessibilitySize ? nil : 1)
         .fixedSize(horizontal: false, vertical: true)
-      Text(app.subtitle.resolved(for: locale))
+      Text(app.subtitle.resolved(for: locale, catalogBundle: iconBundle))
         .font(.subheadline)
         .foregroundStyle(Self.subtitleColor)
         .lineLimit(dynamicTypeSize.isAccessibilitySize ? nil : 2)
@@ -89,7 +89,7 @@ struct AppRow: View {
         Text(badge.label)
       }
     } else {
-      Text(app.category.resolved(for: locale))
+      Text(app.category.resolved(for: locale, catalogBundle: iconBundle))
     }
   }
 
