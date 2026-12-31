@@ -13,22 +13,21 @@ public final class SiblingAppsViewModel {
 
   public let configuration: SiblingAppsConfiguration
   public private(set) var state: State
-  private let bundledRetirements: Set<Int>
+  private let bundled: Catalog
   /// The start time of the last download that did not fail.
   @ObservationIgnored private var lastDownload: ContinuousClock.Instant?
 
   public init(configuration: SiblingAppsConfiguration, devicePlatform: ApplePlatform = .current) {
     self.configuration = configuration
     state = State(devicePlatform: devicePlatform, featuredCount: configuration.featuredCount)
-    let bundled = configuration.catalog.load()
-    bundledRetirements = bundled.retiredAppIDs ?? []
+    bundled = configuration.catalog.load()
     // Use the cache only when a remote catalog is set. Else an old download can hide newer bundled apps.
     let cached = configuration.remoteCatalogURL == nil ? nil : configuration.catalogClient.cached()
-    let available = cached?.excludingRetiredApps(including: bundledRetirements)
+    let available = cached?.applyingUpdates(from: bundled)
     if let available, available.isUsableDownload {
       apply(available)
     } else {
-      apply(bundled.excludingRetiredApps(including: bundledRetirements))
+      apply(bundled.applyingUpdates(from: bundled))
     }
   }
 
@@ -56,7 +55,7 @@ public final class SiblingAppsViewModel {
     lastDownload = .now
     do {
       let download = try await configuration.catalogClient.fetch(url)
-      let catalog = download.excludingRetiredApps(including: bundledRetirements)
+      let catalog = download.applyingUpdates(from: bundled)
       guard catalog.isUsableDownload else {
         // Keep the current catalog and the cache. A bad file on the server must not hide the apps.
         Logger(subsystem: "SiblingApps", category: "catalog")

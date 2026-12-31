@@ -14,6 +14,7 @@ enum AppID {
   static let tally = 6760623633
   static let nightcap = 6769450957
   static let swingCoach = 6806616079
+  static let hourglass = 6844788638
 }
 
 enum Fixtures {
@@ -31,7 +32,7 @@ enum Fixtures {
     )
   }
 
-  /// Makes a view model with `AbdoCatalog`. Wi-Fi QR is the host app and Tateemi is installed.
+  /// Makes a view model with `AbdoCatalog`. Wi-Fi QR is the host app and VaxPage is installed.
   @MainActor
   static func viewModel(
     platform: ApplePlatform = .iPhone,

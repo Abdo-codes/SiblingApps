@@ -130,10 +130,10 @@ struct SnapshotTests {
       category: LocalizedText(["en": "Utilities", "ar": "أدوات"]),
       platforms: [.iPhone, .iPad]
     )
-    let tateemi = CatalogApp(
+    let vaxPage = CatalogApp(
       id: AppID.tateemi,
-      bundleID: "com.abdoelrhman.Tateemi",
-      name: LocalizedText(["en": "Tateemi", "ar": "تطعيمي"]),
+      bundleID: "com.tateemi.app",
+      name: LocalizedText(["en": "VaxPage", "ar": "تطعيمي"]),
       subtitle: LocalizedText([
         "en": "Childhood immunization tracker",
         "ar": "متابعة تطعيمات الأطفال",
@@ -155,7 +155,7 @@ struct SnapshotTests {
     let iconBundle = AbdoCatalog.source.bundle
     let view = List {
       AppRow(app: wifiQR, action: .get, style: .compact, devicePlatform: .iPhone, iconBundle: iconBundle)
-      AppRow(app: tateemi, action: .open, style: .regular, devicePlatform: .iPhone, iconBundle: iconBundle)
+      AppRow(app: vaxPage, action: .open, style: .regular, devicePlatform: .iPhone, iconBundle: iconBundle)
       AppRow(app: sajdah, action: .view, style: .regular, devicePlatform: .iPhone, iconBundle: iconBundle)
     }
     .environment(\.locale, Locale(identifier: variant.isArabic ? "ar" : "en"))

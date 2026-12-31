@@ -235,6 +235,7 @@ ForEach(viewModel.state.featuredApps) { app in
 | `bundleID` | Yes | The package hides the app with the bundle ID of the host. |
 | `name`, `subtitle`, `category` | Yes | One value for each language code. A missing language uses `en`. |
 | `platforms` | Yes | `iPhone`, `iPad`, `appleTV`, `mac`. iPad also shows iPhone apps. |
+| `previousName` | No | A bundled entry can specify the old name by language. When the store and bundle IDs match, an exact old translation in a download or cache takes the current bundled name for that language. Other names stay as supplied. |
 | `iconURL` | No | Used when no icon is bundled. |
 | `urlScheme` | No | Shows "Open" for an installed app. |
 
