@@ -133,6 +133,8 @@ Use language, script, or regional keys such as `fr`, `zh-Hant`, or `pt-BR` in th
 
 Host the same JSON on your server and set `remoteCatalogURL`. When the screen appears, the package downloads the file and caches it. With no cache and no network, it uses `catalog`.
 
+When you withdraw an app, remove its entry and add its numeric App Store ID to the optional top-level `retiredAppIDs` array in your bundled catalog. The package filters these IDs out of older caches and downloads too. Apps added only to the remote feed remain available.
+
 A view model downloads the file one time in each `remoteCatalogRefreshInterval`. The package ignores a downloaded file that has no apps or has a `schemaVersion` larger than `1`. It then keeps the catalog that it shows.
 
 ```swift

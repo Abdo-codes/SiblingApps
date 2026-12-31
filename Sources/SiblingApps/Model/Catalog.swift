@@ -4,6 +4,8 @@ import Foundation
 public struct Catalog: Sendable, Hashable, Codable {
   public var schemaVersion: Int
   public var apps: [CatalogApp]
+  /// Store IDs withdrawn by this publisher, including from earlier cached catalogs.
+  public var retiredAppIDs: Set<Int>?
 
   /// The newest schema version that this version of the package can read.
   public static let supportedSchemaVersion = 1
@@ -15,18 +17,29 @@ public struct Catalog: Sendable, Hashable, Codable {
     schemaVersion <= Self.supportedSchemaVersion && !apps.isEmpty
   }
 
-  public init(schemaVersion: Int, apps: [CatalogApp]) {
+  public init(schemaVersion: Int, apps: [CatalogApp], retiredAppIDs: Set<Int>? = nil) {
     self.schemaVersion = schemaVersion
     self.apps = apps
+    self.retiredAppIDs = retiredAppIDs
+  }
+
+  /// Keep remote-only additions. Absence from the bundle does not mean an app was withdrawn.
+  func excludingRetiredApps(including bundledIDs: Set<Int>) -> Catalog {
+    let excluded = bundledIDs.union(retiredAppIDs ?? [])
+    guard !excluded.isEmpty else { return self }
+    var result = self
+    result.apps.removeAll { excluded.contains($0.id) }
+    return result
   }
 
   private enum CodingKeys: String, CodingKey {
-    case schemaVersion, apps
+    case schemaVersion, apps, retiredAppIDs
   }
 
   public init(from decoder: any Decoder) throws {
     let container = try decoder.container(keyedBy: CodingKeys.self)
     schemaVersion = try container.decode(Int.self, forKey: .schemaVersion)
+    retiredAppIDs = try container.decodeIfPresent(Set<Int>.self, forKey: .retiredAppIDs)
     // Skip an app entry that does not decode, so that one bad entry does not hide all apps.
     apps = try container.decode([LossyApp].self, forKey: .apps).compactMap(\.app)
   }
