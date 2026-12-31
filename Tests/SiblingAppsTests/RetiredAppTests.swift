@@ -13,7 +13,7 @@ struct RetiredAppTests {
       "com.abdoelrhman.CalmWave", "com.abdoelrhman.AngryNona", "com.abdoelrhman.KosharyFatma",
       "com.tateemi.app", "com.eaita.SwingCoach", "com.abdoelrhman.honaelqahra",
       "com.abdoelrhman.HourglassPomo", "com.abdoelrhman.WiFiQR", "com.abdo.Tally",
-      "com.abdoelrhman.AutobeesComplete",
+      "com.abdoelrhman.AutobeesComplete", "com.abdoelrhman.TideToss",
     ]
     let old = Catalog(schemaVersion: 1, apps: Fixtures.bundledCatalog.apps + [retired])
     for host in hosts {

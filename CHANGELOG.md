@@ -2,6 +2,12 @@
 
 This project uses [Semantic Versioning](https://semver.org). Before 1.0.0, a minor version can break the API.
 
+## Unreleased
+
+### Fixed
+
+- Show VaxPage on first launch and after an offline upgrade. Include Hourglass and its icon in the bundled directory.
+
 ## 0.6.1
 
 ### Fixed

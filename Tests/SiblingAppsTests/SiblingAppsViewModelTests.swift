@@ -7,14 +7,14 @@ struct SiblingAppsViewModelTests {
   @Test func hidesTheHostApp() {
     let model = Fixtures.viewModel()
     #expect(!model.state.apps.map(\.id).contains(AppID.wifiQR))
-    #expect(model.state.apps.count == 9)
+    #expect(model.state.apps.count == 10)
   }
 
   @Test func groupsAppsByDevice() {
     let model = Fixtures.viewModel()
     #expect(model.state.deviceApps.map(\.id) == [
       AppID.babaAbdo, AppID.honaElqahra, AppID.tateemi, AppID.colorTalk,
-      AppID.angryNona, AppID.swingCoach, AppID.tally,
+      AppID.angryNona, AppID.swingCoach, AppID.hourglass, AppID.tally,
     ])
     #expect(model.state.otherDeviceApps.map(\.id) == [AppID.sajdah, AppID.nightcap])
   }
@@ -22,7 +22,7 @@ struct SiblingAppsViewModelTests {
   @Test func featuredAppsPutInstalledAppsLast() {
     let model = Fixtures.viewModel()
     #expect(model.state.featuredApps.map(\.id) == [AppID.babaAbdo, AppID.honaElqahra, AppID.colorTalk])
-    #expect(model.state.folderApps.map(\.id) == [AppID.tateemi, AppID.angryNona, AppID.swingCoach, AppID.sajdah])
+    #expect(model.state.folderApps.map(\.id) == [AppID.tateemi, AppID.angryNona, AppID.swingCoach, AppID.hourglass])
   }
 
   @Test func featuredAppsUseInstalledAppsWhenNoOthersAreLeft() {
@@ -51,7 +51,7 @@ struct SiblingAppsViewModelTests {
       }
     }
     #expect(cacheReads.value == 0)
-    #expect(model.state.apps.count == 9)
+    #expect(model.state.apps.count == 10)
   }
 
   @Test func usesTheCacheWithARemoteCatalog() {
@@ -80,7 +80,7 @@ struct SiblingAppsViewModelTests {
       $0.catalogClient.fetch = { _ in throw URLError(.notConnectedToInternet) }
     }
     await model.send(.refresh)
-    #expect(model.state.apps.count == 9)
+    #expect(model.state.apps.count == 10)
   }
 
   @Test func refreshWithoutARemoteCatalogOnlyChecksInstalledApps() async {
@@ -135,7 +135,7 @@ struct SiblingAppsViewModelTests {
       AppID.swingCoach, AppID.colorTalk,
       AppID.babaAbdo, AppID.honaElqahra, AppID.tateemi,
       AppID.angryNona,
-      AppID.sajdah, AppID.tally, AppID.nightcap,
+      AppID.hourglass, AppID.sajdah, AppID.tally, AppID.nightcap,
     ])
     #expect(model.state.featuredApps.map(\.id) == [AppID.swingCoach, AppID.colorTalk, AppID.babaAbdo])
   }
@@ -155,7 +155,7 @@ struct SiblingAppsViewModelTests {
       AppID.colorTalk, AppID.angryNona,
       AppID.babaAbdo, AppID.honaElqahra, AppID.tateemi,
       AppID.swingCoach,
-      AppID.sajdah, AppID.tally, AppID.nightcap,
+      AppID.hourglass, AppID.sajdah, AppID.tally, AppID.nightcap,
     ])
   }
 
@@ -164,7 +164,7 @@ struct SiblingAppsViewModelTests {
       $0.prioritizedBundleIDs = [Fixtures.hostBundleID, "com.eaita.KidColor"]
     }
     #expect(!model.state.apps.map(\.id).contains(AppID.wifiQR))
-    #expect(model.state.apps.count == 9)
+    #expect(model.state.apps.count == 10)
     #expect(model.state.apps.first?.id == AppID.colorTalk)
   }
 
@@ -178,7 +178,7 @@ struct SiblingAppsViewModelTests {
     }
     #expect(model.state.deviceApps.map(\.id) == [
       AppID.swingCoach, AppID.babaAbdo, AppID.honaElqahra, AppID.tateemi,
-      AppID.colorTalk, AppID.angryNona, AppID.tally,
+      AppID.colorTalk, AppID.angryNona, AppID.hourglass, AppID.tally,
     ])
     #expect(model.state.featuredApps.map(\.id) == [AppID.swingCoach, AppID.babaAbdo, AppID.honaElqahra])
     #expect(model.state.otherDeviceApps.map(\.id) == [AppID.nightcap, AppID.sajdah])

@@ -6,6 +6,8 @@ public struct CatalogApp: Sendable, Hashable, Identifiable, Codable {
   public var id: Int
   public var bundleID: String
   public var name: LocalizedText
+  /// A bundled rename applies only when a cached or downloaded translation still has this exact value.
+  public var previousName: LocalizedText?
   public var subtitle: LocalizedText
   public var category: LocalizedText
   public var platforms: [ApplePlatform]
@@ -66,7 +68,7 @@ public struct CatalogApp: Sendable, Hashable, Identifiable, Codable {
   }
 
   private enum CodingKeys: String, CodingKey {
-    case id, bundleID, name, subtitle, category, platforms, iconURL, urlScheme
+    case id, bundleID, name, previousName, subtitle, category, platforms, iconURL, urlScheme
   }
 
   public init(from decoder: any Decoder) throws {
@@ -74,6 +76,7 @@ public struct CatalogApp: Sendable, Hashable, Identifiable, Codable {
     id = try container.decode(Int.self, forKey: .id)
     bundleID = try container.decode(String.self, forKey: .bundleID)
     name = try container.decode(LocalizedText.self, forKey: .name)
+    previousName = try? container.decode(LocalizedText.self, forKey: .previousName)
     subtitle = try container.decode(LocalizedText.self, forKey: .subtitle)
     category = try container.decode(LocalizedText.self, forKey: .category)
     // Ignore platform names that this version of the package does not know.
@@ -88,6 +91,7 @@ public struct CatalogApp: Sendable, Hashable, Identifiable, Codable {
     try container.encode(id, forKey: .id)
     try container.encode(bundleID, forKey: .bundleID)
     try container.encode(name, forKey: .name)
+    try container.encodeIfPresent(previousName, forKey: .previousName)
     try container.encode(subtitle, forKey: .subtitle)
     try container.encode(category, forKey: .category)
     try container.encode(platforms.map(\.rawValue), forKey: .platforms)

@@ -24,11 +24,23 @@ public struct Catalog: Sendable, Hashable, Codable {
   }
 
   /// Keep remote-only additions. Absence from the bundle does not mean an app was withdrawn.
-  func excludingRetiredApps(including bundledIDs: Set<Int>) -> Catalog {
-    let excluded = bundledIDs.union(retiredAppIDs ?? [])
-    guard !excluded.isEmpty else { return self }
+  func applyingUpdates(from bundle: Catalog) -> Catalog {
+    let excluded = (bundle.retiredAppIDs ?? []).union(retiredAppIDs ?? [])
+    let renames = bundle.apps.filter { $0.previousName != nil }
+    guard !excluded.isEmpty || !renames.isEmpty else { return self }
     var result = self
     result.apps.removeAll { excluded.contains($0.id) }
+    for index in result.apps.indices {
+      let app = result.apps[index]
+      guard let current = renames.first(where: { $0.id == app.id && $0.bundleID == app.bundleID }),
+            let old = current.previousName else { continue }
+      // A newer remote title or a translation supplied by the server must win.
+      for (language, value) in old.values where app.name.values[language] == value {
+        if let updated = current.name.values[language] {
+          result.apps[index].name.values[language] = updated
+        }
+      }
+    }
     return result
   }
 
