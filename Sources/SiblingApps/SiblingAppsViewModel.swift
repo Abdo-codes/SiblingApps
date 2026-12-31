@@ -13,15 +13,23 @@ public final class SiblingAppsViewModel {
 
   public let configuration: SiblingAppsConfiguration
   public private(set) var state: State
+  private let bundledRetirements: Set<Int>
   /// The start time of the last download that did not fail.
   @ObservationIgnored private var lastDownload: ContinuousClock.Instant?
 
   public init(configuration: SiblingAppsConfiguration, devicePlatform: ApplePlatform = .current) {
     self.configuration = configuration
     state = State(devicePlatform: devicePlatform, featuredCount: configuration.featuredCount)
+    let bundled = configuration.catalog.load()
+    bundledRetirements = bundled.retiredAppIDs ?? []
     // Use the cache only when a remote catalog is set. Else an old download can hide newer bundled apps.
     let cached = configuration.remoteCatalogURL == nil ? nil : configuration.catalogClient.cached()
-    apply(cached.flatMap { $0.isUsableDownload ? $0 : nil } ?? configuration.catalog.load())
+    let available = cached?.excludingRetiredApps(including: bundledRetirements)
+    if let available, available.isUsableDownload {
+      apply(available)
+    } else {
+      apply(bundled.excludingRetiredApps(including: bundledRetirements))
+    }
   }
 
   public func send(_ input: Input) async {
@@ -29,7 +37,9 @@ public final class SiblingAppsViewModel {
     case .refresh:
       await refresh()
     case let .appTapped(app):
-      await perform(app)
+      // A refresh may have replaced the row before its tap reached the model.
+      guard let current = state.apps.first(where: { $0.id == app.id }) else { return }
+      await perform(current)
     case .dismissQRCode:
       state.presentedQRCodeApp = nil
     case .allAppsShown:
@@ -45,7 +55,8 @@ public final class SiblingAppsViewModel {
     // Set the time before the download starts, so that a second refresh does not start a second download.
     lastDownload = .now
     do {
-      let catalog = try await configuration.catalogClient.fetch(url)
+      let download = try await configuration.catalogClient.fetch(url)
+      let catalog = download.excludingRetiredApps(including: bundledRetirements)
       guard catalog.isUsableDownload else {
         // Keep the current catalog and the cache. A bad file on the server must not hide the apps.
         Logger(subsystem: "SiblingApps", category: "catalog")
@@ -80,6 +91,9 @@ public final class SiblingAppsViewModel {
 
   private func apply(_ catalog: Catalog) {
     state.apps = ordered(catalog.apps)
+    if let presented = state.presentedQRCodeApp {
+      state.presentedQRCodeApp = state.apps.first { $0.id == presented.id }
+    }
     refreshInstalledApps()
   }
 
